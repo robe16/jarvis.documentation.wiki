@@ -2,7 +2,7 @@
 
 GET `/config`
 
-Request for information of the service.
+Returns configuration information of the service.
 
 Sample response as follows:
 
@@ -16,8 +16,12 @@ Sample response as follows:
 
 GET `/info/<resource_requested>`
 
-Request for information from device. Available resource(s) as follows:
+Returns requested information from device.
+
+Available resource(s) as follows:
 * `applist`
+
+**applist**
 
 Sample response as follows:
 
@@ -45,7 +49,37 @@ Sample response as follows:
 
 GET `/commands`
 
-_todo_
+Returns a list of available commands that can be sent to the service using the POST /command API.
+
+Sample response as follows:
+
+    {
+        "commands": ["power",
+                     "0",
+                     "1",
+                     "2",
+                     "3",
+                     "4",
+                     "5",
+                     "6",
+                     "7",
+                     "8",
+                     "9",
+                     "up",
+                     "down",
+                     "left",
+                     "right",
+                     "ok",
+                     "home",
+                     "menu",
+                     "prev",
+                     "volup",
+                     "voldown",
+                     "mute",
+                     "chanup",
+                     "chandown",
+                     ...]
+    }
 
 ### Send command
 
