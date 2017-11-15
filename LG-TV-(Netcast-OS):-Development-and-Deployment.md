@@ -9,5 +9,5 @@ The following parameters are required to build the service, and should be passed
 * `deploymentServer` - String Parameter: Server to deploy the Docker container
 * `deploymentUsername` - String Parameter: Username for the server the Docker container will be deployed to (used for ssh/scp)
 * `portMapped_application ` - String Parameter: Port number to map to the internal docker port that is used within container by application
-* `fileConfig` - String Parameter: Location of service configuration file on host device
+* `fileConfig` - String Parameter: Location of config file on host device
 * `folderLog` - String Parameter: Location of log directory on host device
