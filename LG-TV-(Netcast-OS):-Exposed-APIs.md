@@ -1,19 +1,19 @@
-## Get configuration
+### Get configuration
 
 GET `/config`
 
-## Get information
+### Get information
 
 GET `/info/<resource_requested>`
 
-## Get commands
+### Get commands
 
 GET `/commands`
 
-## Send command
+### Send command
 
 POST `/command`
 
-## Get image
+### Get image
 
-`/img/<filename>`
+GET `/img/<filename>`
