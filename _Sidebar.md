@@ -9,4 +9,4 @@
 * Overview
 * Published APIs
 * Device interaction
-* [[Development and Deployment|LG-TV-(Netcast-OS):-Development-&-Deployment]]
+* [[Development and Deployment|LG-TV-(Netcast-OS):-Development-and-Deployment]]
