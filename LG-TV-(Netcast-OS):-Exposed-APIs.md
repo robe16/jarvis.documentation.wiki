@@ -87,8 +87,8 @@ POST `/command`
 
 _todo_
 
-### Get image
+### Get 'AppIcon' image
 
-GET `/img/<filename>`
+GET `/img/appicon/<auid>/<name>`
 
 _todo_
