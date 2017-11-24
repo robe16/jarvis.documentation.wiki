@@ -12,16 +12,11 @@ Sample response as follows:
         "groups": ["Lounge"]
     }
 
-### Get information
+### Get apps details - ALL
 
-GET `/info/<resource_requested>`
+GET `/apps/all`
 
-Returns requested information from device.
-
-Available resource(s) as follows:
-* `applist`
-
-**applist**
+Returns list of all apps for the device.
 
 Sample response as follows:
 
@@ -32,7 +27,8 @@ Sample response as follows:
             "type": "<type>",
             "cpid": "<cpid>",
             "adult": "<adult>",
-            "icon_name": "<icon_name>"
+            "icon_name": "<icon_name>",
+            "image": "<image_uri>"
         },
         "...": {
             "auid": "...",
@@ -40,9 +36,28 @@ Sample response as follows:
             "type": "...",
             "cpid": "...",
             "adult": "...",
-            "icon_name": "..."
+            "icon_name": "...",
+            "image": "..."
         },
         ...
+    }
+
+### Get apps details - SINGLE
+
+GET `/apps/single/<auid>`
+
+Returns details of specified app for the device.
+
+Sample response as follows:
+
+    {
+        "auid": "<auid>",
+        "name": "<name>",
+        "type": "<type>",
+        "cpid": "<cpid>",
+        "adult": "<adult>",
+        "icon_name": "<icon_name>",
+        "image": "<image_uri>"
     }
 
 ### Get commands
@@ -89,6 +104,6 @@ _todo_
 
 ### Get 'AppIcon' image
 
-GET `/img/appicon/<auid>/<name>`
+GET `/img/appicon/<auid>`
 
 _todo_
