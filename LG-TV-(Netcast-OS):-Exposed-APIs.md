@@ -118,4 +118,4 @@ Sample payload to be posted to the service as follows:
 
 GET `/img/appicon/<auid>`
 
-_todo_
+Returns the image for the app that the provided auid relates to.
