@@ -2,6 +2,8 @@
 
 [[Development and Deployment|Development-and-Deployment]]
 
+[[Taxonomy|Taxonomy]]
+
 ## Services
 
 #### LG TV (Netcast OS)
