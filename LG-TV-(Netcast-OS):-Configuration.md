@@ -3,12 +3,14 @@ Service configuration should be located either directly in the `/config/config.j
 The configuration file should be structured as follows:
 
     {
-        "service_id": "lounge_tv"
+        "service_id": "lounge_tv",
         "type": "tv_lg_netcast",
-        "name": "TV",
+        "name_long": "Lounge TV",
+        "name_short": "TV",
         "groups": [
             "Lounge"
         ],
+        "subservices": [],
         "details": {
             "pairingkey": "123456",
             "ipaddress": "192.168.0.xxx"
