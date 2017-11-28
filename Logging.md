@@ -1,5 +1,7 @@
 A common logging approach is taken across all services to allow for consistent readability and ease of log correlation in future.
 
+All log entries are delimited by a double colon symbol - `::`
+
 All log entries will contain:
 * `timestamp` - Timestamp of the entry in format `%Y/%m/%d %H.%M.%S.%f`
 * `serviceid` - Service ID (e.g. lounge_tv, webserver, etc.)
