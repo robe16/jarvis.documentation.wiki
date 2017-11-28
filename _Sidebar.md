@@ -4,6 +4,8 @@
 
 [[Taxonomy|Taxonomy]]
 
+[[Logging|Logging]]
+
 ## Services
 
 #### LG TV (Netcast OS)
