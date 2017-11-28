@@ -11,7 +11,9 @@ All log entries will contain:
 
 Following the above, different values will follow depending on the log category:
 
-**INBOUND**
+### Inbound
+These entries relate to requests coming into the service.
+
 * `ip` - IP address of client that made the request
 * `uri` - Resource that the client requested
 * `method` - HTTP request method (e.g. GET, PUT, POST, etc.)
@@ -22,7 +24,9 @@ Pattern for non-error INBOUND log entry:
 
 `INFO:root::{timestamp}::{serviceid}::{servicetype}::INBOUND::{result}::{ip}::{uri}::{method}::{httpresponse}::{desc}`
 
-**INTERNAL**
+### Internal
+These entries relate to operations and functions carried out within the service.
+
 * `operation` - Operation or function being carried out by the service
 * `desc` - [optional] Additional information, such as state of operation being run
 
@@ -30,7 +34,9 @@ Pattern for non-error INTERNAL log entry:
 
 `INFO:root::{timestamp}::{serviceid}::{servicetype}::INTERNAL::{result}::{operation}::{desc}`
 
-**OUTBOUND**
+### Outbound
+These entries relate to interactions initiated by the service externally (e.g. to a device or web API).
+
 * `ip` - URL/IP address of API that a request has been made to
 * `uri` - API resource that has been called
 * `method` - HTTP request method (e.g. GET, PUT, POST, etc.)
@@ -41,7 +47,7 @@ Pattern for non-error OUTBOUND log entry:
 
 `INFO:root::{timestamp}::{serviceid}::{servicetype}::OUTBOUND::{result}::{ip}::{uri}::{method}::{httpresponse}::{desc}`
 
-### Exceptions
+## Exceptions
 Each of the above log entries also has an exception equivalent:
 
 `ERROR:root::{timestamp}::{serviceid}::{servicetype}::INBOUND::{result}::{exception}::{ip}::{uri}::{method}::{httpresponse}::{desc}`
