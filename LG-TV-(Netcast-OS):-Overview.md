@@ -1,7 +1,7 @@
 Link to repository: https://github.com/robe16/jarvis.tv_lg_netcast
 
 ![tv_lg_netcast](https://github.com/robe16/jarvis.documentation/blob/master/images/jarvis.tv_lg_netcast.jpg)
-**Figure: Service overview**
+**Figure: Service interface overview**
 
 ***
 
