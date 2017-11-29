@@ -1,10 +1,9 @@
 ## [[Overview|Home]]
 
-[[Development and Deployment|Development-and-Deployment]]
-
-[[Taxonomy|Taxonomy]]
-
-[[Logging|Logging]]
+* [[Development and Deployment|Development-and-Deployment]]
+* [[Taxonomy|Taxonomy]]
+* [[Logging|Logging]]
+* [[Broadcasting & Discovery|Broadcasting-&-Discovery]]
 
 ## Services
 
