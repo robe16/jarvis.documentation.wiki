@@ -96,22 +96,28 @@ Sample response as follows:
                      ...]
     }
 
-### Send command
+### Send command - KEY INPUT
 
-POST `/command`
+POST `/command/keyInput`
 
-Sends a command to the device, returning a HTTP status code in response.
+Sends a keyInput command to the device, returning a HTTP status code in response.
 
 Sample payload to be posted to the service as follows:
 
     {
-        "command": "<keyInput or executeApp>",
-        "keyInput": {
-            "key": "<key as per GET commands list>"
-        },
-        "executeApp": {
-            "auid": "<auid specific to the app to be launched>"
-        }
+        "keyInput": "<key as per GET commands list>"
+    }
+
+### Send command - EXECUTE APP
+
+POST `/command/executeApp`
+
+Sends an executeApp command to the device, returning a HTTP status code in response.
+
+Sample payload to be posted to the service as follows:
+
+    {
+        "executeApp": "<auid specific to the app to be launched>"
     }
 
 ### Get 'AppIcon' image
