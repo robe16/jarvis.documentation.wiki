@@ -12,3 +12,7 @@ Where:
 * `port` - Port number that the service's resources are accessed with.
 
 The IP address is retrieved automatically via the Python script, and as such is not required in the broadcast message.
+
+### Other uses
+
+It is proposed that some services utilise the broadcast capability to send notifications or alerts, such as a change in temperature (Nest Thermostat) or a change of channel (Media device). This is still a conceptual idea and has not yet been developed further.
