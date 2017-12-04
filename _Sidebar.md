@@ -3,7 +3,7 @@
 * [[Development and Deployment|Development-and-Deployment]]
 * [[Taxonomy|Taxonomy]]
 * [[Logging|Logging]]
-* [[Broadcasting & Discovery|Broadcasting-&-Discovery]]
+* [[Broadcasting and Discovery|Broadcasting-and-Discovery]]
 
 ## Services
 
