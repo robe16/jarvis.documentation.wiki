@@ -12,54 +12,6 @@ Sample response as follows:
         "groups": ["Lounge"]
     }
 
-### Get apps details - ALL
-
-GET `/apps/all`
-
-Returns list of all apps for the device.
-
-Sample response as follows:
-
-    {
-        "<auid>": {
-            "auid": "<auid>",
-            "name": "<name>",
-            "type": "<type>",
-            "cpid": "<cpid>",
-            "adult": "<adult>",
-            "icon_name": "<icon_name>",
-            "image": "<image_uri>"
-        },
-        "...": {
-            "auid": "...",
-            "name": "...",
-            "type": "...",
-            "cpid": "...",
-            "adult": "...",
-            "icon_name": "...",
-            "image": "..."
-        },
-        ...
-    }
-
-### Get apps details - SINGLE
-
-GET `/apps/single/<auid>`
-
-Returns details of specified app for the device.
-
-Sample response as follows:
-
-    {
-        "auid": "<auid>",
-        "name": "<name>",
-        "type": "<type>",
-        "cpid": "<cpid>",
-        "adult": "<adult>",
-        "icon_name": "<icon_name>",
-        "image": "<image_uri>"
-    }
-
 ### Get commands
 
 GET `/commands`
@@ -118,6 +70,54 @@ Sample payload to be posted to the service as follows:
 
     {
         "executeApp": "<auid specific to the app to be launched>"
+    }
+
+### Get apps details - ALL
+
+GET `/apps/all`
+
+Returns list of all apps for the device.
+
+Sample response as follows:
+
+    {
+        "<auid>": {
+            "auid": "<auid>",
+            "name": "<name>",
+            "type": "<type>",
+            "cpid": "<cpid>",
+            "adult": "<adult>",
+            "icon_name": "<icon_name>",
+            "image": "<image_uri>"
+        },
+        "...": {
+            "auid": "...",
+            "name": "...",
+            "type": "...",
+            "cpid": "...",
+            "adult": "...",
+            "icon_name": "...",
+            "image": "..."
+        },
+        ...
+    }
+
+### Get apps details - SINGLE
+
+GET `/apps/single/<auid>`
+
+Returns details of specified app for the device.
+
+Sample response as follows:
+
+    {
+        "auid": "<auid>",
+        "name": "<name>",
+        "type": "<type>",
+        "cpid": "<cpid>",
+        "adult": "<adult>",
+        "icon_name": "<icon_name>",
+        "image": "<image_uri>"
     }
 
 ### Get 'AppIcon' image
