@@ -56,7 +56,7 @@ Sample payload to be posted to the service as follows:
         "command": "<command as per GET commands list>"
     }
 
-### Get commands
+### Get channels
 
 GET `/channels`
 
@@ -87,6 +87,20 @@ Sample payload to be posted to the service as follows:
         "channel": "<channel name as per GET channels list>"
     }
 
+### Get current channel
+
+GET `/channel`
+
+Returns a the current channel from the device.
+
+Sample response as follows:
+
+    {
+        "channel": {"number": "108",
+                    "name": "BBC One,
+                    "quality": "hd"}
+    }
+
 ### Get recordings
 
 GET `/recordings`
@@ -96,7 +110,31 @@ Returns a details of the recordings currently stored on the device.
 Sample response as follows:
 
     {
-        "recordings": {...}
+        "timestamp": {...},
+        "recordings": {
+            "0": {
+                "folderName": "Marvel's Inhumans",
+                "type": "tv"
+                "items": {
+                    "0": {
+                        "episodeTitle": "Divide -- And Conquer",
+                        "episodeNumber": {
+                            "series": "01",
+                            "episode": "03"
+                        },
+                        "channel": {
+                            "name: "Sky1"
+                        },
+                        "description": "The Inhumans desperately search for each other in the wake of Maximus' coup. They must learn who they can trust on Earth.",
+                        "recordingDate": "08-11-2017",
+                        "mpaaRating": "",
+                    },
+                    "1": {...},
+                    ...
+            },
+            "1": {...},
+            ...
+        }
     }
 
 ### Enter pin
