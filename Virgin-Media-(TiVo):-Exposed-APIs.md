@@ -58,9 +58,9 @@ Sample payload to be posted to the service as follows:
 
 ### Get commands
 
-GET `/commands`
+GET `/channels`
 
-Returns a list of available commands that can be sent to the service using the POST /command API.
+Returns a list of channels that can be sent to the service using the POST /channel API.
 
 Sample response as follows:
 
@@ -74,3 +74,35 @@ Sample response as follows:
                      "Sky 2": {"sd": True, "hd": False}
                      ...}
     }
+
+### Send channel
+
+POST `/channel`
+
+Sends channel to the device, returning a HTTP status code in response.
+
+Sample payload to be posted to the service as follows:
+
+    {
+        "channel": "<channel as per GET channels list>"
+    }
+
+### Get recordings
+
+GET `/recordings`
+
+Returns a details of the recordings currently stored on the device.
+
+Sample response as follows:
+
+    {
+        "recordings": {...}
+    }
+
+### Enter pin
+
+POST `/enterpin`
+
+Commands the service to enter the pin number to the device, returning a HTTP status code in response.
+
+No payload is required for this resource.
