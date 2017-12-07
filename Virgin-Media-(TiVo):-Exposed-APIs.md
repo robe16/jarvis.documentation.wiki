@@ -110,7 +110,7 @@ Returns a details of the recordings currently stored on the device.
 Sample response as follows:
 
     {
-        "timestamp": {...},
+        "timestamp": {"07/12/2017 20:28"},
         "recordings": {
             "0": {
                 "folderName": "Marvel's Inhumans",
