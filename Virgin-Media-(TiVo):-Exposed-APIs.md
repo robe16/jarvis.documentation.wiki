@@ -84,7 +84,7 @@ Sends channel to the device, returning a HTTP status code in response.
 Sample payload to be posted to the service as follows:
 
     {
-        "channel": "<channel as per GET channels list>"
+        "channel": "<channel name as per GET channels list>"
     }
 
 ### Get recordings
