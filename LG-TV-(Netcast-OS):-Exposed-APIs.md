@@ -8,15 +8,17 @@ Sample response as follows:
 
     {
         "service_id": "lounge_tv,
-        "name": "Lounge TV",
-        "groups": ["Lounge"]
+        "name_long": "Lounge TV",
+        "name_short": "TV",
+        "groups": ["Lounge"],
+        "subservices": []
     }
 
 ### Get commands
 
 GET `/commands`
 
-Returns a list of available commands that can be sent to the service using the POST /command API.
+Returns a list of available commands that can be sent to the service using the POST /command/keyInput API.
 
 Sample response as follows:
 
@@ -69,7 +71,7 @@ Sends an executeApp command to the device, returning a HTTP status code in respo
 Sample payload to be posted to the service as follows:
 
     {
-        "executeApp": "<auid specific to the app to be launched>"
+        "executeApp": "<auid specific to the app to be launched as GET apps details>"
     }
 
 ### Get apps details - ALL
