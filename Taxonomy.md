@@ -47,7 +47,7 @@ An example configuration file demonstrating the above is as follows:
         ],
         "details": {
             "tokenexpiry": "24/01/2027 22:21:19",
-            "token": "c.f7lcKL6sDT7QWI2wrG1g7sjTQpF0mw3gCcyx0123456789xx9Y55fsRTo3kk0rjXabcdefghiJKLMNopqrstUvWxyZ2A31RDvDQpvWYErbwFWnI3LpgLRR79hw2OYHj4yvvKorWYmgr7m0NA",
+            "token": "c.f7lcKL6sDT7QWI2wrG1g... ...mgr7m0NA",
             "state": "STATE"
         }
     }
