@@ -5,3 +5,49 @@ The Jarvis system is built using Groups, Services and Sub-services:
 
 The following represents the relationships between Groups, Services and Sub-services:
 ![Taxonomy](https://github.com/robe16/jarvis.documentation/blob/master/images/taxonomy.jpg)
+
+***
+
+An example configuration file demonstrating the above is as follows:
+
+    {
+        "service_id": "nest_account",
+        "type": "nest_account",
+        "name_long": "Household Nest",
+        "name_short": "Nest",
+        "groups": [
+            "Home"
+        ],
+        "subservices": [
+            {
+                "type": "thermostat"
+                "id": "peyiJNo0IldT2YlIVtYaGQ"
+                "groups": [
+                    "Heating",
+                    "Landing"
+                ]
+            },
+            {
+                "type": "protect"
+                "id": "RTMTKxsQTCxzVcsySOHPxKoF4OyCi001"
+                "groups": [
+                    "Smoke Detectors",
+                    "Kitchen"
+                ]
+            },
+            {
+                "type": "protect"
+                "id": "RTMTKxsQTCxzVcsySOHPxKoF4OyCi002"
+                "groups": [
+                    "Smoke Detectors",
+                    "Landing"
+                ]
+            },
+            {...}
+        ],
+        "details": {
+            "tokenexpiry": "24/01/2027 22:21:19",
+            "token": "c.f7lcKL6sDT7QWI2wrG1g7sjTQpF0mw3gCcyx0123456789xx9Y55fsRTo3kk0rjXabcdefghiJKLMNopqrstUvWxyZ2A31RDvDQpvWYErbwFWnI3LpgLRR79hw2OYHj4yvvKorWYmgr7m0NA",
+            "state": "STATE"
+        }
+    }
