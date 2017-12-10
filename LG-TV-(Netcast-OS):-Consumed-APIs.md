@@ -1,16 +1,16 @@
-# Sending of commands
+## Sending of commands
 
 _TODO_
 
-### keyInput
+#### keyInput
 
 _TODO_
 
-### executeApp
+#### executeApp
 
 _TODO_
 
-# TV Apps List
+## TV Apps List
 
 http://developer.lgappstv.com/TV_HELP/index.jsp?topic=%2Flge.tvsdk.references.book%2Fhtml%2FUDAP%2FUDAP%2FObtaining+the+Apps+list+Controller+Host.htm
 
@@ -32,7 +32,7 @@ Note - If both index and number are 0, the list of all apps in the category spec
 
 {APPnumber} specifies the number of apps to be obtained from the starting index. This value has to be greater than or equal to the index value. The value can be from 1 to 1024.
 
-### Returned data from the TV
+#### Returned data from the TV
 
 The data is returned from the TV in the following format:
 
