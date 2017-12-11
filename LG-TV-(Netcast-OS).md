@@ -2,7 +2,10 @@ Link to repository: https://github.com/robe16/jarvis.tv_lg_netcast
 
 Contents:
 * [Overview](#overview)
-
+* [Configuration](#configuration)
+* [Exposed APIs](#exposed-apis)
+* [Consumed APIs](#consumed-apis)
+* [Development and Deployment](#development-and-deployment)
 
 # Overview
 
@@ -172,7 +175,7 @@ Returns the image for the app that the provided auid relates to.
 
 # Consumed APIs
 
-## Sending of commands
+### Sending of commands
 
 _TODO_
 
@@ -184,7 +187,7 @@ _TODO_
 
 _TODO_
 
-## TV Apps List
+### TV Apps List
 
 http://developer.lgappstv.com/TV_HELP/index.jsp?topic=%2Flge.tvsdk.references.book%2Fhtml%2FUDAP%2FUDAP%2FObtaining+the+Apps+list+Controller+Host.htm
 
