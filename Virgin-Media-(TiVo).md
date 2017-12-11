@@ -17,7 +17,7 @@ Link to repository: https://github.com/robe16/jarvis.virginmeda_tivo
 
 ### Developer documentation for TiVo devices
 
-Online documentation: **TODO**
+Online documentation: _TODO_
 
 # Configuration
 
