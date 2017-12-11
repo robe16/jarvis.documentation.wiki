@@ -12,10 +12,4 @@
 
 ## Interfaces
 
-#### Web Server
-
-* [[Overview|Web-Server:-Overview]]
-* [[Configuration|Web-Server:-Configuration]]
-* [[Exposed APIs|Web-Server:-Exposed-APIs]]
-* [[Consumed APIs|Web-Server:-Consumed-APIs]]
-* [[Development and Deployment|Web-Server:-Development-and-Deployment]]
+* [[Web Server|Web-Server]]
