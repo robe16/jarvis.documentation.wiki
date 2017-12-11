@@ -8,14 +8,7 @@
 ## Services
 
 * [[LG TV (Netcast OS)|LG-TV-(Netcast-OS)]]
-
-#### Virgin Media (TiVo)
-
-* [[Overview|Virgin-Media-(TiVo):-Overview]]
-* [[Configuration|Virgin-Media-(TiVo):-Configuration]]
-* [[Exposed APIs|Virgin-Media-(TiVo):-Exposed-APIs]]
-* [[Consumed APIs|Virgin-Media-(TiVo):-Consumed-APIs]]
-* [[Development and Deployment|Virgin-Media-(TiVo):-Development-and-Deployment]]
+* [[Virgin Media (TiVo)|Virgin-Media-(TiVo)]]
 
 ## Interfaces
 
