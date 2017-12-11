@@ -1,0 +1,44 @@
+Contents:
+* [Overview](#overview)
+* [Configuration](#configuration)
+* [Exposed APIs](#exposed-apis)
+* [Consumed APIs](#consumed-apis)
+* [Development and Deployment](#development-and-deployment)
+
+# Overview
+
+Link to repository: https://github.com/robe16/jarvis.webserver
+
+![webserver](https://github.com/robe16/jarvis.documentation/blob/master/images/jarvis.webserver.jpg)
+**Figure: Service interface overview**
+
+# Configuration
+
+#### No configuration is required for the _webserver_ service.
+
+It is to be noted that this may change in future when handling users and changeable settings (e.g. light/dark UI themes, etc.)
+
+# Exposed APIs
+
+_TODO_
+
+# Consumed APIs
+
+All APIs consumed by the _webserver_ service are as per the **exposed APIs** documentation for each service (e.g. _virginmedia_tivo_ and _tv_lg_netcast_).
+
+As such, there are no detail to document here.
+
+# Development and Deployment
+
+See the project's master [Development and Deployment](Development-and-Deployment) page for further information.
+
+### Parameters
+
+The following parameters are required to build the service, and should be passed through from the Jenkins pipeline:
+
+* `githubUrl` - String Parameter: GitHub URL for checking out project
+* `appName` - String Parameter: Name of application for Docker image and container
+* `deploymentServer` - String Parameter: Server to deploy the Docker container
+* `deploymentUsername` - String Parameter: Username for the server the Docker container will be deployed to (used for ssh/scp)
+* `portApplication` - String Parameter: Port number used by application to expose APIs on
+* `folderLog` - String Parameter: Location of log directory on host device
