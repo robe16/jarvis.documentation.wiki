@@ -47,6 +47,42 @@ GET `/group/page/<group_id>``
 <kbd>![Group Page](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.group_browser.png)</kbd>
 **Figure: Group page (Browser)**
 
+### Service Page
+
+GET `/service/page/<service_id>`
+
+_TODO_
+
+### Send Service Command
+
+POST `/service/command/<service_id>`
+
+_TODO_
+
+### Get Service Image
+
+GET `/service/image/<service_id>/<filename>`
+
+_TODO_
+
+### Get Favicon
+
+GET `/favicon.ico`
+
+_TODO_
+
+### Get Image
+
+GET `/image/<category>/<filename>`
+
+_TODO_
+
+### Get Resource
+
+GET `/resource/<type>/<filename>`
+
+Returns resource files, such as CSS, JS and font files.
+
 # Consumed APIs
 
 All APIs consumed by the _webserver_ service are as per the **exposed APIs** documentation for each service (e.g. _virginmedia_tivo_ and _tv_lg_netcast_).
