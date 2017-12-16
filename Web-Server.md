@@ -27,12 +27,25 @@ GET `/`
 <kbd>![Home](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.home_browser.png)</kbd>
 **Figure: Home page (Browser)**
 
-### Service Statuses
+### Service Status
 
 GET `/services/status`
 
-<kbd>![Service Statuses](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.servicestatus_browser.png)</kbd>
-**Figure: Service Statuses page (Browser)**
+<kbd>![Service Status](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.servicestatus_browser.png)</kbd>
+**Figure: Service Status page (Browser)**
+
+### Remove Service
+
+DELETE `/services/remove/<service_id>`
+
+_TODO_
+
+### Group Page
+
+GET `/group/page/<group_id>``
+
+<kbd>![Group Page](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.group_browser.png)</kbd>
+**Figure: Group page (Browser)**
 
 # Consumed APIs
 
