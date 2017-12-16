@@ -9,7 +9,7 @@ Contents:
 
 # Overview
 
-![tv_lg_netcast](https://github.com/robe16/jarvis.documentation/blob/master/images/jarvis.tv_lg_netcast.jpg)
+![tv_lg_netcast](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.tv_lg_netcast.jpg)
 **Figure: Service interface overview**
 
 ***
