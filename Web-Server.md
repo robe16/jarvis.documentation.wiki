@@ -24,7 +24,7 @@ It is to be noted that this may change in future when handling users and changea
 
 GET `/`
 
-![Home](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.home_browser.png)
+<kbd>![Home](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.home_browser.png)</kbd>
 **Figure: Home page (Browser)**
 
 # Consumed APIs
