@@ -54,8 +54,6 @@ GET `/service/page/<service_id>`
 <kbd>![Group Page](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.service_browser.png)</kbd>
 **Figure: Service page (Browser)**
 
-_TODO_
-
 ### Send Service Command
 
 POST `/service/command/<service_id>`
@@ -100,8 +98,6 @@ Instruct service to send required numbers to enter pin number into device:
         "command": "enterpin"
     }
 
-_TODO_
-
 ### Get Service Image
 
 GET `/service/image/<service_id>/<filename>`
@@ -109,8 +105,6 @@ GET `/service/image/<service_id>/<filename>`
 Relay request to return image from service.
 
 HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the parameters variable _bottle_resource_cache_life_.
-
-_TODO_
 
 ### Get Favicon
 
@@ -120,8 +114,6 @@ Return favicon image held within the _webserver_ service.
 
 HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the parameters variable _bottle_resource_cache_life_.
 
-_TODO_
-
 ### Get Image
 
 GET `/image/<category>/<filename>`
@@ -129,8 +121,6 @@ GET `/image/<category>/<filename>`
 Return images held within the _webserver_ service.
 
 HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the parameters variable _bottle_resource_cache_life_.
-
-_TODO_
 
 ### Get Resource
 
