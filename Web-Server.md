@@ -104,7 +104,7 @@ GET `/service/image/<service_id>/<filename>`
 
 Relay request to return image from service.
 
-HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the parameters variable _bottle_resource_cache_life_.
+HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the _parameters.py_ variable _bottle_resource_cache_life_.
 
 ### Get Favicon
 
@@ -112,7 +112,7 @@ GET `/favicon.ico`
 
 Return favicon image held within the _webserver_ service.
 
-HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the parameters variable _bottle_resource_cache_life_.
+HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the _parameters.py_ variable _bottle_resource_cache_life_.
 
 ### Get Image
 
@@ -120,7 +120,7 @@ GET `/image/<category>/<filename>`
 
 Return images held within the _webserver_ service.
 
-HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the parameters variable _bottle_resource_cache_life_.
+HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the _parameters.py_ variable _bottle_resource_cache_life_.
 
 ### Get Resource
 
@@ -128,7 +128,7 @@ GET `/resource/<type>/<filename>`
 
 Returns resource files, such as CSS, JS and font files, held within the _webserver_ service.
 
-HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the parameters variable _bottle_resource_cache_life_.
+HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the _parameters.py_ variable _bottle_resource_cache_life_.
 
 # Consumed APIs
 
