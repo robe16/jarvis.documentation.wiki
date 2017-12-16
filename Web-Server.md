@@ -27,6 +27,13 @@ GET `/`
 <kbd>![Home](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.home_browser.png)</kbd>
 **Figure: Home page (Browser)**
 
+### Service Statuses
+
+GET `/services/status`
+
+<kbd>![Service Statuses](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.servicestatus_browser.png)</kbd>
+**Figure: Service Statuses page (Browser)**
+
 # Consumed APIs
 
 All APIs consumed by the _webserver_ service are as per the **exposed APIs** documentation for each service (e.g. _virginmedia_tivo_ and _tv_lg_netcast_).
