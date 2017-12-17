@@ -20,24 +20,24 @@ An example configuration file demonstrating the above is as follows:
         ],
         "subservices": [
             {
-                "type": "thermostat"
-                "id": "peyiJNo0IldT2YlIVtYaGQ"
+                "type": "thermostat",
+                "id": "peyiJNo0IldT2YlIVtYaGQ",
                 "groups": [
                     "Heating",
                     "Landing"
                 ]
             },
             {
-                "type": "protect"
-                "id": "RTMTKxsQTCxzVcsySOHPxKoF4OyCi001"
+                "type": "protect",
+                "id": "RTMTKxsQTCxzVcsySOHPxKoF4OyCi001",
                 "groups": [
                     "Smoke Detectors",
                     "Kitchen"
                 ]
             },
             {
-                "type": "protect"
-                "id": "RTMTKxsQTCxzVcsySOHPxKoF4OyCi002"
+                "type": "protect",
+                "id": "RTMTKxsQTCxzVcsySOHPxKoF4OyCi002",
                 "groups": [
                     "Smoke Detectors",
                     "Landing"
