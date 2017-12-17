@@ -133,7 +133,7 @@ Sample response as follows:
 
     _TODO_
 
-### Get data - THERMOSTATS/PROTECTS/CAMS
+### Get data - SPECIFIC DEVICE
 
 GET `/devices/<device_type>/<device_id>`
 
