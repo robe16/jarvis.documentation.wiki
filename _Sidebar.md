@@ -9,6 +9,7 @@
 
 * [[LG TV (Netcast OS)|LG-TV-(Netcast-OS)]]
 * [[Virgin Media (TiVo)|Virgin-Media-(TiVo)]]
+* [[Nest|Nest]]
 
 ## Interfaces
 
