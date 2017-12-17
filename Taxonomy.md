@@ -12,7 +12,6 @@ An example configuration file demonstrating the above is as follows:
 
     {
         "service_id": "nest_account",
-        "type": "nest_account",
         "name_long": "Household Nest",
         "name_short": "Nest",
         "groups": [
