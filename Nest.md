@@ -26,23 +26,49 @@ Service configuration should be located either directly in the `/config/config.j
 The configuration file should be structured as follows:
 
     {
-        "service_id": "lounge_tivo",
-        "name_long": "Lounge Virgin Media",
-        "name_short": "Virgin Media",
+        "service_id": "nest_account",
+        "name_long": "Household Nest",
+        "name_short": "Nest",
         "groups": [
-            "Lounge"
+            "Home"
         ],
-        "subservices": [],
+        "subservices": [
+            {
+                "type": "thermostat",
+                "id": "peyiJNo0IldT2YlIVtYaGQ",
+                "groups": [
+                    "Heating",
+                    "Landing"
+                ]
+            },
+            {
+                "type": "protect",
+                "id": "RTMTKxsQTCxzVcsySOHPxKoF4OyCi001",
+                "groups": [
+                    "Smoke Detectors",
+                    "Kitchen"
+                ]
+            },
+            {
+                "type": "protect",
+                "id": "RTMTKxsQTCxzVcsySOHPxKoF4OyCi002",
+                "groups": [
+                    "Smoke Detectors",
+                    "Landing"
+                ]
+            },
+            {...}
+        ],
         "details": {
-            "mak": "1234567890",
-            "pin": "0000",
-            "ipaddress": "192.168.0.xxx",
-            "package": [
-                "Full House",
-                "movies_sky"
-            ]
+            "oauth_tokenexpiry": "24/01/2027 22:21:19",
+            "oauth_token": "c.f7lcKL6sDT7QWI2wrG1g... ...mgr7m0NA",
+            "oauth_state": "STATE",
+            "client_id": "12345678-432a-0000-aa37-abcdefghijkl",
+            "client_secret": "6Nq1234Fah4k3218abdcbcdTI"
         }
     }
+
+It is to be noted that the `client_id` and `client_secret` (although normally specific to an app and not a single deployment of the app) are not shared and should be entered into the _config.json_ file. It is expected that those wishing to utilise the code in part/full will apply for and use their own API Keys and Client IDs/Secrets.
 
 # Exposed APIs
 
