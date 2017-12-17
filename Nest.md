@@ -10,7 +10,7 @@ Contents:
 
 Link to repository: https://github.com/robe16/jarvis.nest
 
-![tv_lg_netcast](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.nest.jpg)
+![nest](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.nest.jpg)
 **Figure: Service interface overview**
 
 ***
