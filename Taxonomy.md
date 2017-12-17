@@ -45,8 +45,8 @@ An example configuration file demonstrating the above is as follows:
             {...}
         ],
         "details": {
-            "tokenexpiry": "24/01/2027 22:21:19",
-            "token": "c.f7lcKL6sDT7QWI2wrG1g... ...mgr7m0NA",
-            "state": "STATE"
+            "oauth_tokenexpiry": "24/01/2027 22:21:19",
+            "oauth_token": "c.f7lcKL6sDT7QWI2wrG1g... ...mgr7m0NA",
+            "oauth_state": "STATE"
         }
     }
