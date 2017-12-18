@@ -149,7 +149,7 @@ Sample response as follows:
 
 # Consumed APIs
 
-_TODO_
+All APIs consumed are exposed as exposed by the Nest client service. Details of these APIs can be found at  [https://developers.nest.com/](https://developers.nest.com/).
 
 # Development and Deployment
 
