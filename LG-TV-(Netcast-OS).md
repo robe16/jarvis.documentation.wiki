@@ -238,6 +238,7 @@ See the project's master [Development and Deployment](Development-and-Deployment
 
 The following parameters are required to build the service, and should be passed through from the Jenkins pipeline:
 
+* `serviceID` - String Parameter: serviceID that will be used for individual container image
 * `deploymentServer` - String Parameter: Server to deploy the Docker container
 * `deploymentUsername` - String Parameter: Username for the server the Docker container will be deployed to (used for ssh/scp)
 * `portApplication` - String Parameter: Port number used by application to expose APIs on
