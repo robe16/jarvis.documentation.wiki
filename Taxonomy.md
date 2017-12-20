@@ -4,7 +4,7 @@ The Jarvis system is built using Groups, Services and Sub-services:
 * **Groups** - A common grouping of services and sub-services. Such groupings can be based upon room (e.g. lounge, kitchen), grouping of devices (e.g. lounge media station - TV, TiVo, etc.) or a theme (e.g. heating, lights).
 
 The following represents the relationships between Groups, Services and Sub-services:
-![Taxonomy](https://docs.google.com/drawings/d/e/2PACX-1vTTEgn3TWOB4ITwx7eY_RxiRuvOkJh2YNZrUiETwRLFpZE7AUDjlwTBfvudky0ywKYIK8RIu5tijcTu/pub)
+![Taxonomy](https://docs.google.com/drawings/d/e/2PACX-1vTTEgn3TWOB4ITwx7eY_RxiRuvOkJh2YNZrUiETwRLFpZE7AUDjlwTBfvudky0ywKYIK8RIu5tijcTu/pub?w=769&h=281)
 
 ***
 
