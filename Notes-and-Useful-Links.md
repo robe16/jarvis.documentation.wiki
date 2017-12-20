@@ -1,4 +1,8 @@
-The following details ongoing thoughts, aspirations and work in progress:
+Proposed approach for deployment utilising load balancing:
+
+![Deployment Design](https://docs.google.com/drawings/d/e/2PACX-1vQnPylQLUxdq08WibGnT-txuTjzn5e95GHR1cxFuOc_mJBnPQQ8ITML82E-cecAO9CSM2usaQ737ObL/pub?w=1489&h=768)
+
+The following page details ongoing thoughts, aspirations and work in progress:
 
 ### TLS
 
