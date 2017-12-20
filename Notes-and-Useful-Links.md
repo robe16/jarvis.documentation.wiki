@@ -12,7 +12,7 @@ To investigate creating setting up own CA for issuing of certificates for use ac
 
 Potential guidance to be attempted:
 
-[https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/](https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/)
+[How to Create Your Own SSL Certificate Authority for Local HTTPS Development](https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/)
 
 ### Load balancing
 
@@ -20,4 +20,4 @@ To investigate load balancing across pre-defined ports for each Jarvis service (
 
 Potential guidance to be attempted:
 
-[https://www.upcloud.com/support/how-to-set-up-load-balancing/](https://www.upcloud.com/support/how-to-set-up-load-balancing/)
+[How to Configure Load Balancing with Nginx](https://www.upcloud.com/support/how-to-set-up-load-balancing/)
