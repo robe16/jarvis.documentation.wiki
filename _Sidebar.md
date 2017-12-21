@@ -1,6 +1,7 @@
 ## [[Overview|Home]]
 
-* [[Development and Deployment|Development-and-Deployment]]
+* [[Continuous-Integration-Continuous-Deployment-(CICD)|Continuous-Integration-Continuous-Deployment-(CICD)]]
+* [[Deployment Approach|Deployment-Approach]]
 * [[Taxonomy|Taxonomy]]
 * [[Logging|Logging]]
 * [[Broadcasting and Discovery|Broadcasting-and-Discovery]]
