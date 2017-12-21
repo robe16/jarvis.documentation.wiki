@@ -65,6 +65,10 @@ The configuration file should be structured as follows:
             "oauth_state": "STATE",
             "client_id": "12345678-432a-0000-aa37-abcdefghijkl",
             "client_secret": "6Nq1234Fah4k3218abdcbcdTI"
+        },
+        "port": {
+            "broadcast": 8080,
+            "listen": [8081, 8082, ...]
         }
     }
 
