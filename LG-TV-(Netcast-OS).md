@@ -38,6 +38,10 @@ The configuration file should be structured as follows:
         "details": {
             "pairingkey": "123456",
             "ipaddress": "192.168.0.xxx"
+        },
+        "port": {
+            "broadcast": 8080,
+            "listen": [8081, 8082, ...]
         }
     }
 
