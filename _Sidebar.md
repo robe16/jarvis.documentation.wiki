@@ -1,6 +1,6 @@
 ## [[Overview|Home]]
 
-* [[Continuous-Integration-Continuous-Deployment-(CICD)|Continuous-Integration-Continuous-Deployment-(CICD)]]
+* [[Continuous Integration Continuous Deployment (CICD)|Continuous-Integration-Continuous-Deployment-(CICD)]]
 * [[Deployment Approach|Deployment-Approach]]
 * [[Taxonomy|Taxonomy]]
 * [[Logging|Logging]]
