@@ -21,7 +21,7 @@ The configuration file should be structured as follows:
     }
         "service_id": "webserver",
         "port": {
-            "broadcast": 8080,
+            "broadcast": False,
             "listen": [8081, 8082, ...]
         }
     }
