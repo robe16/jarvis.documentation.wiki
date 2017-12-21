@@ -41,6 +41,10 @@ The configuration file should be structured as follows:
                 "Full House",
                 "movies_sky"
             ]
+        },
+        "port": {
+            "broadcast": 8080,
+            "listen": [8081, 8082, ...]
         }
     }
 
