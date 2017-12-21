@@ -19,6 +19,7 @@ Service configuration should be located either directly in the /config/config.js
 The configuration file should be structured as follows:
 
     }
+        "service_id": "webserver",
         "port": {
             "broadcast": 8080,
             "listen": [8081, 8082, ...]
