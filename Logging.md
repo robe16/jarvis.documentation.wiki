@@ -28,7 +28,7 @@ These entries relate to requests coming into the service.
 
 Pattern for non-error INBOUND log entry:
 
-`timestamp={timestamp}, service_id={service_id}, service_type={service_type}, category=INBOUND, result={result}, client_ip={client_ip}, client_user={client_user}, server_ip={server_ip}, server_thread_port={server_thread_port}, server_method={server_method}, server_request_uri={server_request_uri}, server_request_query={server_request_query}, server_request_body={server_request_body}, http_response_code={http_response_code}, description={description}`
+_timestamp={timestamp}, service_id={service_id}, service_type={service_type}, category=INBOUND, result={result}, client_ip={client_ip}, client_user={client_user}, server_ip={server_ip}, server_thread_port={server_thread_port}, server_method={server_method}, server_request_uri={server_request_uri}, server_request_query={server_request_query}, server_request_body={server_request_body}, http_response_code={http_response_code}, description={description}_
 
 ### Internal
 These entries relate to operations and functions carried out within the service.
@@ -37,7 +37,7 @@ These entries relate to operations and functions carried out within the service.
 
 Pattern for non-error INTERNAL log entry:
 
-`timestamp={timestamp}, service_id={service_id}, service_type={service_type}, category=INTERNAL, result={result}, operation={operation}, description={description}`
+_timestamp={timestamp}, service_id={service_id}, service_type={service_type}, category=INTERNAL, result={result}, operation={operation}, description={description}_
 
 ### Outbound
 These entries relate to interactions initiated by the service externally (e.g. to a device or web API).
@@ -52,4 +52,4 @@ These entries relate to interactions initiated by the service externally (e.g. t
 
 Pattern for non-error OUTBOUND log entry:
 
-`timestamp={timestamp}, service_id={service_id}, service_type={service_type}, category=OUTBOUND, result={result}, service_ip={service_ip}, service_port={service_port}, service_method={service_method}, service_request_uri={service_request_uri}, service_request_query={service_request_query}, service_request_body={service_request_body}, http_response_code={http_response_code}, description={description}`
+_timestamp={timestamp}, service_id={service_id}, service_type={service_type}, category=OUTBOUND, result={result}, service_ip={service_ip}, service_port={service_port}, service_method={service_method}, service_request_uri={service_request_uri}, service_request_query={service_request_query}, service_request_body={service_request_body}, http_response_code={http_response_code}, description={description}_
