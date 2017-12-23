@@ -1,11 +1,3 @@
-Proposed approach for deployment utilising load balancing onto single Raspberry Pi host:
-
-![Deployment Design](https://docs.google.com/drawings/d/e/2PACX-1vQnPylQLUxdq08WibGnT-txuTjzn5e95GHR1cxFuOc_mJBnPQQ8ITML82E-cecAO9CSM2usaQ737ObL/pub?w=1622&h=889)
-
-
-***
-
-
 The following details ongoing thoughts, aspirations and work in progress:
 
 ### TLS
