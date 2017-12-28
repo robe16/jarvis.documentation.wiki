@@ -10,7 +10,7 @@ Contents:
 
 Link to repository: https://github.com/robe16/jarvis.virginmeda_tivo
 
-![tv_lg_netcast](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.virginmeda_tivo.png)
+![virginmeda_tivo](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.virginmeda_tivo.png)
 **Figure: Service interface overview**
 
 ***
