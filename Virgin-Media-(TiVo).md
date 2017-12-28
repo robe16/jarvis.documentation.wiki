@@ -10,7 +10,7 @@ Contents:
 
 Link to repository: https://github.com/robe16/jarvis.virginmeda_tivo
 
-![virginmeda_tivo](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.virginmeda_tivo.png)
+![virginmeda_tivo](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.virginmedia_tivo.png)
 **Figure: Service interface overview**
 
 ***
