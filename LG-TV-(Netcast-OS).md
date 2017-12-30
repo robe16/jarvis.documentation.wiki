@@ -192,6 +192,12 @@ Sample response as follows:
         "level": "<Current volume level>"
     }
 
+### Get screenshot
+
+GET `/img/screenshot`
+
+Returns the image for the current view displayed on the TV screen.
+
 # Consumed APIs
 
 ### Sending of commands
