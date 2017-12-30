@@ -177,6 +177,21 @@ GET `/img/appicon/<auid>`
 
 Returns the image for the app that the provided auid relates to.
 
+### Get volume
+
+GET `/volume`
+
+Returns details of current volume status and volume parameters of the TV.
+
+Sample response as follows:
+
+    {
+        "mute": "<true or false>",
+        "minLevel": "<Minimum volume level>",
+        "maxLevel": "<Maximum volume level>",
+        "level": "<Current volume level>"
+    }
+
 # Consumed APIs
 
 ### Sending of commands
