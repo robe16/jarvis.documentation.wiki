@@ -99,7 +99,9 @@ Sample response as follows:
                      ...]
     }
 
-### Send command - KEY INPUT
+### Send command
+
+#### KEY INPUT
 
 POST `/command/keyInput`
 
@@ -111,7 +113,7 @@ Sample payload to be posted to the service as follows:
         "keyInput": "<key as per GET commands list>"
     }
 
-### Send command - EXECUTE APP
+#### EXECUTE APP
 
 POST `/command/executeApp`
 
@@ -121,6 +123,39 @@ Sample payload to be posted to the service as follows:
 
     {
         "executeApp": "<auid specific to the app to be launched as GET apps details>"
+    }
+
+#### TOUCH MOVE
+
+POST `/command/touch/move`
+
+Sends a command to the device instructing it to move the on screen cursor, returning a HTTP status code in response.
+
+Sample payload to be posted to the service as follows:
+
+    {
+        "touchMoveX": "<Displacement value of X coordinate>"
+        "touchMoveY": "<Displacement value of Y coordinate>"
+    }
+
+#### TOUCH CLICK
+
+POST `/command/touch/click`
+
+Sends a command to the device instructing it to click the on screen cursor, returning a HTTP status code in response.
+
+No payload is required for this request, however an empty JSON object is accepted.
+
+#### TOUCH WHEEL
+
+POST `/command/touch/wheel`
+
+Sends a command to the device instructing it scroll in the direction as per the value ('up' or 'down') sent within the payload, returning a HTTP status code in response.
+
+Sample payload to be posted to the service as follows:
+
+    {
+        "touchWheelDirection": "<up or down>"
     }
 
 ### Get apps details - ALL
