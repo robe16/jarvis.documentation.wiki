@@ -192,6 +192,18 @@ Sample response as follows:
         "level": "<Current volume level>"
     }
 
+### Get 3D status
+
+GET `/3d`
+
+Returns details of current 3D status of the TV.
+
+Sample response as follows:
+
+    {
+        "is3D": "<true or false>"
+    }
+
 ### Get screenshot
 
 GET `/img/screenshot`
