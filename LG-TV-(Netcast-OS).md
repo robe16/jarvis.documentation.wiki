@@ -158,7 +158,9 @@ Sample payload to be posted to the service as follows:
         "touchWheelDirection": "<up or down>"
     }
 
-### Get apps details - ALL
+### Get apps details
+
+#### ALL
 
 GET `/apps/all`
 
@@ -188,7 +190,7 @@ Sample response as follows:
         ...
     }
 
-### Get apps details - SINGLE
+#### SINGLE
 
 GET `/apps/single/<auid>`
 
