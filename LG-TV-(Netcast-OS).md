@@ -186,7 +186,7 @@ Returns details of current volume status and volume parameters of the TV.
 Sample response as follows:
 
     {
-        "mute": "<true or false>",
+        "mute": <true or false>,
         "minLevel": "<Minimum volume level>",
         "maxLevel": "<Maximum volume level>",
         "level": "<Current volume level>"
@@ -201,7 +201,7 @@ Returns details of current 3D status of the TV.
 Sample response as follows:
 
     {
-        "is3D": "<true or false>"
+        "is3D": <true or false>
     }
 
 ### Get screenshot
