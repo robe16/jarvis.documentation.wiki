@@ -86,6 +86,27 @@ Execution of app:
         "auid": "<auid>"
     }
 
+Move on-screen cursor:
+
+    {
+        "command": "touchMove",
+        "touchMoveX": "<touchMoveX>",
+        "touchMoveY": "<touchMoveY>"
+    }
+
+Click on-screen cursor:
+
+    {
+        "command": "touchClick"
+    }
+
+Scroll page:
+
+    {
+        "command": "touchWheel",
+        "touchWheelDirection": "<up or down>"
+    }
+
 **virginmedia_tivo**
 
 Sending of key (numbers, power, direction, etc.):
