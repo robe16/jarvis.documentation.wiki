@@ -110,7 +110,12 @@ Returns all information relating to structures and devices.
 
 Sample response as follows:
 
-    _TODO_
+    {
+        "structures": {...},
+        "thermostats": {...},
+        "smoke_co_alarms": {...},
+        "cameras": {...},
+    }
 
 ### Get data - DEVICES
 
@@ -120,7 +125,11 @@ Returns information relating to all devices (Nest Thermostats, Nest Protects and
 
 Sample response as follows:
 
-    _TODO_
+    {
+        "thermostats": {...},
+        "smoke_co_alarms": {...},
+        "cameras": {...},
+    }
 
 ### Get data - THERMOSTATS/PROTECTS/CAMS
 
@@ -135,7 +144,13 @@ Devices dependant on `device_type` value, with acceptable values being:
 
 Sample response as follows:
 
-    _TODO_
+    {    {
+        "<device_type>": {
+            "<device_id>": {...},
+            ...
+        },
+    }
+    }
 
 ### Get data - SPECIFIC DEVICE
 
@@ -149,7 +164,11 @@ The `device_id` value is specific to the device for which information is being r
 
 Sample response as follows:
 
-    _TODO_
+    {
+        "<device_type>": {
+            "<device_id>": {...}
+        },
+    }
 
 # Consumed APIs
 
