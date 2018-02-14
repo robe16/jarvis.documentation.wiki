@@ -76,6 +76,8 @@ It is to be noted that the `client_id` and `client_secret` (although normally sp
 
 # Exposed APIs
 
+For the fields `structures`, `thermostats`, `smoke_co_alarms` and `cameras`, the child fields will match those as per the Nest APIs (see section 'Consumed APIs'). Some data stripping is undertaken to the data prior to sending to the client - see `data_stripping.py`for further details.
+
 ### Get configuration
 
 GET `/config`
@@ -114,7 +116,7 @@ Sample response as follows:
         "structures": {...},
         "thermostats": {...},
         "smoke_co_alarms": {...},
-        "cameras": {...},
+        "cameras": {...}
     }
 
 ### Get data - DEVICES
@@ -128,7 +130,7 @@ Sample response as follows:
     {
         "thermostats": {...},
         "smoke_co_alarms": {...},
-        "cameras": {...},
+        "cameras": {...}
     }
 
 ### Get data - THERMOSTATS/PROTECTS/CAMS
@@ -144,12 +146,11 @@ Devices dependant on `device_type` value, with acceptable values being:
 
 Sample response as follows:
 
-    {    {
+    {
         "<device_type>": {
             "<device_id>": {...},
             ...
-        },
-    }
+        }
     }
 
 ### Get data - SPECIFIC DEVICE
@@ -167,7 +168,7 @@ Sample response as follows:
     {
         "<device_type>": {
             "<device_id>": {...}
-        },
+        }
     }
 
 # Consumed APIs
