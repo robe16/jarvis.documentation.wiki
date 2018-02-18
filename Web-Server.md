@@ -72,62 +72,60 @@ Relays the command to the relevant service. Different services require different
 
 **tv_lg_netcast**
 
-Sending of key (numbers, power, direction, etc.):
-
     {
-        "command": "keyInput",
-        "key": "<key>"
+        "type": "object",
+        "command": {"type": "string", "enum": ["keyInput", "executeApp", "touchMove", "touchClick", "touchWheel"]},
+        "key": {"type": "string"},
+        "auid": {"type": "string"},
+        "touchMoveX": {"type": "number"},
+        "touchMoveY": {"type": "number"},
+        "touchWheelDirection": {"type": "string", "enum": ["up", "down"]},
+        "required": ["command"]
     }
 
-Execution of app:
-
-    {
-        "command": "executeApp",
-        "auid": "<auid>"
-    }
-
-Move on-screen cursor:
-
-    {
-        "command": "touchMove",
-        "touchMoveX": "<touchMoveX>",
-        "touchMoveY": "<touchMoveY>"
-    }
-
-Click on-screen cursor:
-
-    {
-        "command": "touchClick"
-    }
-
-Scroll page:
-
-    {
-        "command": "touchWheel",
-        "touchWheelDirection": "<up or down>"
-    }
+* Sending of key (numbers, power, direction, etc.): `command` has value "keyInput" and `key` has value for the required _key_.
+* Execution of app: `command` has value "executeApp" and `auid` has value for the required _auid_.
+* Move on-screen cursor: `command` has value "touchMove", `touchMoveX` has value for the required _touchMoveX_ and `touchMoveY` has value for the required _touchMoveY_.
+* Click on-screen cursor: `command` has value "touchClick"
+* Scroll page: `command` has value "touchWheel" and `touchWheelDirection` has value "up" or "down".
 
 **virginmedia_tivo**
 
-Sending of key (numbers, power, direction, etc.):
-
     {
-        "command": "command",
-        "code": "<code>"
+        "type": "object",
+        "command": {"type": "string", "enum": ["command", "channel", "enterpin"]},
+        "code": "<code>",
+        "channel": "<channel_name>",
+        "required": ["command"]
     }
 
-Sending of channel name for service to instruct device to change channel:
+* Sending of key (numbers, power, direction, etc.): `command` has value "command" and `code` has value for the required _code_.
+* Sending of channel name for service to instruct device to change channel: `command` has value "channel" and `channel` has value for the required _channel_name_.
+* Instruct service to send required numbers to enter pin number into device: `command` has value "enterpin".
+
+**nest**
 
     {
-        "command": "channel",
-        "channel": "<channel_name>"
+        "type": "object",
+        "device_type": <device_type>,
+        "device_id": {"type" : "string"},
+        "label": {"type" : "string"},
+        "temperature_scale": {"type": "string", "enum": ["F", "C"]},
+        "target_temperature_c": {"type" : "float", "minimum": 9, "maximum": 32},
+        "target_temperature_f": {"type" : "integer", "minimum": 50, "maximum": 90},
+        "target_temperature_high_c": {"type" : "float"},
+        "target_temperature_high_f": {"type" : "integer"},
+        "target_temperature_low_c": {"type" : "float"},
+        "target_temperature_low_f": {"type" : "integer"},
+        "hvac_mode": {"type": "string", "enum": ["heat", "cool", "heat-cool", "eco", "off"]},
+        "fan_timer_active": {"type" : "boolean"},
+        "fan_timer_duration": {"type" : "integer", "enum": [15, 30, 45, 60, 120, 240, 480, 720]}
+        "required": ["device_type", "device_id"]
     }
 
-Instruct service to send required numbers to enter pin number into device:
+* Sending of updates for a defined device (thermostat or camera) as per the payload values.
 
-    {
-        "command": "enterpin"
-    }
+Note: not all values are required - mandatory fields are `device_type` and `device_id`.
 
 ### Get Service Image
 
