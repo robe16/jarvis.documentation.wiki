@@ -2,6 +2,7 @@
 
 * [[Continuous Integration and Continuous Deployment (CICD)|Continuous-Integration-and-Continuous-Deployment-(CICD)]]
 * [[Deployment Approach|Deployment-Approach]]
+* [[Code Structure|Code Structure]]
 * [[Taxonomy|Taxonomy]]
 * [[Logging|Logging]]
 * [[Broadcasting and Discovery|Broadcasting-and-Discovery]]
