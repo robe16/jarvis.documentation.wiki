@@ -14,6 +14,7 @@ The Jarvis system is a re-working of the [HomeControl project](https://github.co
 ***
 
 List of services to be developed and brought into the Jarvis ecosystem:
+
 * `DONE` LG TV (Netcast)
 * `DONE` Virgin Media (TiVo)
 * Xbox ONE
@@ -22,3 +23,8 @@ List of services to be developed and brought into the Jarvis ecosystem:
 * TV Listings
 * `DONE` News
 * Weather
+
+List of clients to be developed and brought into the Jarvis ecosystem:
+
+* Alexa proxy
+* magic Mirror
