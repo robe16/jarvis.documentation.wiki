@@ -27,4 +27,4 @@ List of services to be developed and brought into the Jarvis ecosystem:
 List of clients to be developed and brought into the Jarvis ecosystem:
 
 * Alexa proxy
-* magic Mirror
+* Magic Mirror
