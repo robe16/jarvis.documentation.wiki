@@ -9,3 +9,16 @@ The Jarvis system is a re-working of the [HomeControl project](https://github.co
 
 ![e2e](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.e2e_high_level_design.png)
 **Figure: End to end architectural view**
+
+
+***
+
+List of services to be developed and brought into the Jarvis ecosystem:
+* `DONE` LG TV (Netcast)
+* `DONE` Virgin Media (TiVo)
+* Xbox ONE
+* `DONE` Nest
+* iCloud
+* TV Listings
+* `DONE` News
+* Weather
