@@ -93,7 +93,29 @@ Returns all information relating to structures and devices.
 Sample response as follows:
 
     {
-        "articles": [...]
+        "articles": [...],
+        "sources": {...}
+    }
+
+### Get Top Headlines
+
+GET `/news/headlines/<option>`
+
+Values for `option` are as follows, and will be populated using the values held in _config.json_:
+* sources
+* categories
+* country
+* language
+
+Returns all information relating to structures and devices.
+
+Sample response as follows:
+
+    {
+        "sources": {
+            "<id>": {...},
+            ...
+        }
     }
 
 # Consumed APIs
