@@ -78,7 +78,7 @@ Sample response as follows:
         ]
     }
 
-### Get Top Headlines
+### Get Sources
 
 GET `/news/headlines/<option>`
 
@@ -87,8 +87,6 @@ Values for `option` are as follows, and will be populated using the values held 
 * categories
 * country
 * language
-
-Returns all information relating to structures and devices.
 
 Sample response as follows:
 
@@ -97,17 +95,14 @@ Sample response as follows:
         "sources": {...}
     }
 
-### Get Top Headlines
+### Get Sources
 
-GET `/news/headlines/<option>`
+GET `/news/sources/<option>`
 
 Values for `option` are as follows, and will be populated using the values held in _config.json_:
-* sources
 * categories
 * country
 * language
-
-Returns all information relating to structures and devices.
 
 Sample response as follows:
 
