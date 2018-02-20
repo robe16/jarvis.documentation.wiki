@@ -10,7 +10,7 @@ Contents:
 
 Link to repository: https://github.com/robe16/jarvis.news
 
-![nest](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.news.png)
+![news](https://github.com/robe16/jarvis.documentation/blob/master/images/design/jarvis.news.png)
 **Figure: Service interface overview**
 
 ***
