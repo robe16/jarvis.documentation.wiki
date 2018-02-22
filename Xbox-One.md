@@ -61,7 +61,7 @@ Sample response as follows:
         "subservices": []
     }
 
-### Get commands
+### Get power status
 
 GET `/powerstatus`
 
