@@ -11,6 +11,7 @@
 
 * [[LG TV (Netcast OS)|LG-TV-(Netcast-OS)]]
 * [[Virgin Media (TiVo)|Virgin-Media-(TiVo)]]
+* [[Xbox One|Xbox-One]]
 * [[Nest|Nest]]
 * [[News|News]]
 
