@@ -83,7 +83,7 @@ Schema for the payload to be posted to the service as follows:
 
     {
         "type": "object",
-        "command": {"type" : "string", "enum": ["powerOn"]},
+        "command": {"type" : "string", "enum": ["power"]},
         "required": ["command"]
     }
 
