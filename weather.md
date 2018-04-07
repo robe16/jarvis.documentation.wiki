@@ -86,7 +86,7 @@ Sample response as follows:
 
 GET `/weather/sunrise-sunset/<date>`
 
-The date' variable will be provided in YYYY-MM-DD format. Also accepts other date formats and even relative date formats. If not present, date defaults to current date. Optional.
+The `date` variable will be provided in YYYY-MM-DD format. Also accepts other date formats and even relative date formats. If not present, date defaults to current date. Optional.
 
 Sample response as follows:
 
