@@ -14,6 +14,7 @@
 * [[Xbox One|Xbox-One]]
 * [[Nest|Nest]]
 * [[News|News]]
+* [[Weather|Weather]]
 
 ## Interfaces
 
