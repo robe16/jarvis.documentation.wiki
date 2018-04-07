@@ -46,7 +46,7 @@ The configuration file should be structured as follows:
         }
     }
 
-It is to be noted that the `newsapi_key` (although normally specific to an app and not a single deployment of the app) are not shared and should be entered into the _config.json_ file. It is expected that those wishing to utilise the code in part/full will apply for and use their own API Key.
+It is to be noted that the `newsapi_key` (although normally specific to an app and not a single deployment of the app) is not shared and should be entered into the _config.json_ file. It is expected that those wishing to utilise the code in part/full will apply for and use their own API Key.
 
 # Exposed APIs
 
@@ -61,21 +61,11 @@ Returns configuration information of the service.
 Sample response as follows:
 
     {
-        "service_id": "nest_account,
-        "name_long": "Nest",
-        "name_short": "Home Nest",
-        "groups": ["Home"],
-        "subservices": [
-            {
-                "type": "thermostat",
-                "id": "peyiJNo0IldT2YlIVtYaGQ",
-                "groups": [
-                    "Heating",
-                    "Landing"
-                ]
-            },
-            {...}
-        ]
+        "service_id": "news,
+        "name_long": "News",
+        "name_short": "News",
+        "groups": ["Info"],
+        "subservices": []
     }
 
 ### Get Sources
