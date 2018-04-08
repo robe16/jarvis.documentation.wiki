@@ -51,8 +51,6 @@ It is to be noted that the `metoffice_key` (although normally specific to an app
 
 # Exposed APIs
 
-All child fields within the `articles` field will be as per newspi.org API schema.
-
 ### Get configuration
 
 GET `/config`
