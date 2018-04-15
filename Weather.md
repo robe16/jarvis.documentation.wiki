@@ -17,11 +17,11 @@ Link to repository: https://github.com/robe16/jarvis.weather
 
 ### Developer documentation for metoffice.gov.uk
 
-Online documentation: [https://www.metoffice.gov.uk/datapoint/support/api-reference]
+Online documentation: https://www.metoffice.gov.uk/datapoint/support/api-reference
 
 ### Developer documentation for sunrise-sunset.org
 
-Online documentation: [https://sunrise-sunset.org/api]
+Online documentation: https://sunrise-sunset.org/api
 
 # Configuration
 
@@ -92,7 +92,7 @@ Sample response as follows:
 
 # Consumed APIs
 
-All APIs consumed are exposed as exposed by the metoffice and sunrise-sunset.org client services. Details of these APIs can be found at [https://www.metoffice.gov.uk/datapoint/support/api-reference] and [https://sunrise-sunset.org/api].
+All APIs consumed are exposed as exposed by the metoffice and sunrise-sunset.org client services. Details of these APIs can be found at https://www.metoffice.gov.uk/datapoint/support/api-reference and https://sunrise-sunset.org/api.
 
 # Development and Deployment
 
