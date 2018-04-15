@@ -17,7 +17,7 @@ Link to repository: https://github.com/robe16/jarvis.tvlistings
 
 ### Developer documentation for bleb.org
 
-Online documentation: [http://bleb.org/tv/]
+Online documentation: http://bleb.org/tv/
 
 # Configuration
 
