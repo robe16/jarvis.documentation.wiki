@@ -5,6 +5,7 @@ All services will use the following template for the file structures of the micr
     │   ├── common functions
     │   │   ├── query_to_string.py
     │   │   ├── redirect_url.py [*]
+    │   │   ├── time_functions.py [*]
     │   │   ├── urlencode.py
     │   ├── config
     │   │   ├── config.json
