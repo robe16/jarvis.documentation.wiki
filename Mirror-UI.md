@@ -37,6 +37,16 @@ In order to disable screen blanking, the **/etc/lightdm/lightdm.conf** should be
     [SeatDefaults]
     xserver-command=X -s 0 -dpms
 
+### Install Electron
+
+Installation of Electron is done using the `npm` functionality. The following commands were used to install npm and Electron:
+
+`apt-get install npm`
+
+`npm install electron --save-dev --save-exact`
+
+An error was encountered whilst running the second command, therefore it was run in superuser mode (`sudo -s`)
+
 # Configuration
 
 _TODO_
