@@ -1,5 +1,6 @@
 Contents:
 * [Overview](#overview)
+* [Setup](#setup)
 * [Configuration](#configuration)
 * [Consumed APIs](#consumed-apis)
 * [Development and Deployment](#development-and-deployment)
@@ -12,6 +13,29 @@ Link to repository: https://github.com/robe16/jarvis.mirrorui
 **Figure: Service interface overview**
 
 Inspired by the [Magic Mirror](https://magicmirror.builders/) project, this UI is designed to be deployed to a similar physical build but work with the rest of the Jarvis eco-system.
+
+# Setup
+
+### Rotate screen
+
+If the mirror is to be portrait in orientation, the following command should be used to rotate the screen:
+
+`display_rotate=X`
+
+Where X is on of the following values:
+* `0` for Normal
+* `1` for 90 degrees
+* `2` for 180 degrees
+* `3` for 270 degrees
+* `0x10000` for horizontal flip
+* `0x20000` for vertical flip
+
+### Disable screen blanking
+
+In order to disable screen blanking, the **/etc/lightdm/lightdm.conf** should be updated with the following:
+
+    [SeatDefaults]
+    xserver-command=X -s 0 -dpms
 
 # Configuration
 
