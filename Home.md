@@ -20,12 +20,12 @@ List of services to be developed and brought into the Jarvis ecosystem:
 * Xbox ONE
 * `DONE` Nest
 * iCloud
-* TV Listings
+* `DONE` TV Listings
 * `DONE` News
-* Weather
+* `DONE` Weather
 
 List of clients to be developed and brought into the Jarvis ecosystem:
 
 * `DONE` Web Server _(updates as new services added)_
 * Alexa proxy
-* Magic Mirror
+* `IN PROGRESS` Magic Mirror
