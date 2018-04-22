@@ -61,6 +61,8 @@ Installation of Auto-Launcher is done using the `npm` functionality using the fo
 
 `npm install --save auto-launch`
 
+_IN PROGRESS_ - see https://www.npmjs.com/package/auto-launch for further details
+
 # Configuration
 
 _TODO_
