@@ -45,7 +45,7 @@ Installation of Electron is done using the `npm` functionality. The following co
 
 `npm install electron --save-dev --save-exact`
 
-An error was encountered whilst running the second command, therefore it was run in superuser mode (`sudo -s`)
+_Note:_ An error was encountered whilst running the second command, therefore it was run in superuser mode (`sudo -s`)
 
 # Configuration
 
