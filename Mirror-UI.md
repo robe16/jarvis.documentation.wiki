@@ -42,7 +42,11 @@ In order to disable screen blanking, the **/etc/lightdm/lightdm.conf** should be
 
 Use the `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart` command and add the following line to the file:
 
-`@chromium-browser --kiosk --disable-session-crashed-bubble --disable-infobars http://www.example.com`
+`@chromium-browser --kiosk --incognito --disable-infobars http://www.example.com`
+
+* `--kiosk` - opens Chromium in kiosk mode, thereby hiding menu and address bars and displaying only the browser's page window.
+* `--incognito` - opens Chromium in incognito mode, which removes the 'restore previous pages' message when incorrectly shut down.
+* `--disable-infobars` - removes info bars from view.
 
 # Configuration
 
