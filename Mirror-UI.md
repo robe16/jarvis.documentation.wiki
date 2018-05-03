@@ -38,11 +38,11 @@ In order to disable screen blanking, the **/etc/lightdm/lightdm.conf** should be
     [SeatDefaults]
     xserver-command=X -s 0 -dpms
 
-### Disable “Chromium didn’t shut down correctly” message
+### Set Chromium to autorun on startup
 
-When starting Chromium, use the `--disable-session-crashed-bubble` and `--disable-infobars` flags. For example:
+Use the `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart` command and add the following line to the file:
 
-`/usr/bin/chromium-browser --start-fullscreen --disable-session-crashed-bubble --disable-infobars http://www.example.com`
+`@chromium-browser --kiosk --disable-session-crashed-bubble --disable-infobars http://www.example.com`
 
 # Configuration
 
