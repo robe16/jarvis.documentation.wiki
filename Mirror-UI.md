@@ -14,7 +14,6 @@ Link to repository: https://github.com/robe16/jarvis.mirrorui
 
 Inspired by the [Magic Mirror](https://magicmirror.builders/) project, this UI is designed to be deployed to a similar physical build but work with the rest of the Jarvis eco-system.
 
-This project uses [Electron](https://electronjs.org/) in order to run the HTML without the need to open within a web browser.
 
 # Setup
 
@@ -39,29 +38,11 @@ In order to disable screen blanking, the **/etc/lightdm/lightdm.conf** should be
     [SeatDefaults]
     xserver-command=X -s 0 -dpms
 
-### Install npm
+### Disable “Chromium didn’t shut down correctly” message
 
-The following command was used to install npm:
+When starting Chromium, use the `--disable-session-crashed-bubble` and `--disable-infobars` flags. For example:
 
-`apt-get install npm`
-
-### Install Electron
-
-Installation of Electron is done using the `npm` functionality using the following command
-
-`npm install electron --save-dev --save-exact`
-
-_Note:_ An error was encountered whilst running the second command, therefore it was run in superuser mode (`sudo -s`)
-
-### Install Auto-Launcher
-
-Auto-Launcher is used to auto-launch the Electron application upon startup.
-
-Installation of Auto-Launcher is done using the `npm` functionality using the following command:
-
-`npm install --save auto-launch`
-
-_IN PROGRESS_ - see https://www.npmjs.com/package/auto-launch for further details
+`/usr/bin/chromium-browser --start-fullscreen --disable-session-crashed-bubble --disable-infobars http://www.example.com`
 
 # Configuration
 
