@@ -60,9 +60,7 @@ As such, there is no detail to document here.
 
 # Development and Deployment
 
-_Working notes as cicd approach is developed_
-
-Within Electron, it is possible to package the app into a file and deploy to a specific destination, as detailed [here](https://electronjs.org/docs/tutorial/application-distribution#packaging-your-app-into-a-file). This will allow for the use of Jenkins to package the app and transfer to the defined location via SSH.
+_TODO_
 
 ### Parameters
 
