@@ -17,6 +17,8 @@ Inspired by the [Magic Mirror](https://magicmirror.builders/) project, this UI i
 
 # Setup
 
+The following setup steps have been used for a deployment on a Raspberry Pi running Raspbian OS. The steps _should_ work with other versions of Linux.
+
 ### Rotate screen
 
 If the mirror is to be portrait in orientation, the following command should be used to rotate the screen:
