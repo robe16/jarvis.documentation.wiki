@@ -67,6 +67,22 @@ Sample response as follows:
         "subservices": []
     }
 
+### Get Location
+
+GET `/weather/location`
+
+Sample response as follows:
+
+    TODO
+
+### Get Forecast
+
+GET `/weather/all`
+
+Sample response as follows:
+
+    TODO
+
 ### Get Forecast
 
 GET `/weather/forecast/<option>`
