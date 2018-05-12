@@ -67,21 +67,44 @@ Sample response as follows:
         "subservices": []
     }
 
+### Get All details
+
+GET `/weather/all`
+
+Sample response as follows:
+
+    {
+        "units": {
+            "3hourly": {...},
+            "daily": {...}
+        },
+        "days": {
+            "0": {
+                "date": "2018-05-12",
+                "nighttime": {...},
+                "daytime": {...},
+                "3hourly": {...},
+                "sunRiseSet": {...}
+            },
+            ...
+        },
+        "location": {...}
+    }
+
 ### Get Location
 
 GET `/weather/location`
 
 Sample response as follows:
 
-    TODO
-
-### Get Forecast
-
-GET `/weather/all`
-
-Sample response as follows:
-
-    TODO
+    {
+        "latitude": "53.6995",
+        "name": "Brighouse",
+        "longitude": "-1.781",
+        "unitaryAuthArea": "West Yorkshire",
+        "region": "yh",
+        "elevation": "54.0"
+    }
 
 ### Get Forecast
 
@@ -104,7 +127,10 @@ The `date` variable will be provided in YYYY-MM-DD format. Also accepts other da
 
 Sample response as follows:
 
-    TODO
+    {
+        "sunrise": "2018-05-12 05:09:29",
+        "sunset": "2018-05-12 20:57:27"
+    }
 
 # Consumed APIs
 
