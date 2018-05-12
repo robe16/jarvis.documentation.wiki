@@ -80,7 +80,7 @@ Sample response as follows:
 
     TODO
 
-### Get Sources
+### Get Sunrise & Sunset
 
 GET `/weather/sunrise-sunset/<date>`
 
