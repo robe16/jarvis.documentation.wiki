@@ -68,7 +68,7 @@ Sample response as follows:
         "subservices": []
     }
 
-### Get Sources
+### Get Headlines
 
 GET `/news/headlines/<option>`
 
@@ -85,7 +85,7 @@ Sample response as follows:
         "sources": {...}
     }
 
-### Get Sources
+### Get News articles based on configured Sources
 
 GET `/news/sources/<option>`
 
