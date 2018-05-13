@@ -50,6 +50,14 @@ Use the `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart` command and add
 * `--incognito` - opens Chromium in incognito mode, which removes the 'restore previous pages' message when incorrectly shut down.
 * `--disable-infobars` - removes info bars from view.
 
+### Hide cursor
+
+Use `sudo apt-get install unclutter` to install Unclutter.
+
+Followign this, use the `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart` command and add the following line to the file:
+
+`@unclutter -idle 0.1`
+
 # Configuration
 
 _TODO_
