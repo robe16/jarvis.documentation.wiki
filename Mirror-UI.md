@@ -54,7 +54,7 @@ Use the `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart` command and add
 
 Use `sudo apt-get install unclutter` to install Unclutter.
 
-Followign this, use the `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart` command and add the following line to the file:
+Following this, use the `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart` command and add the following line to the file:
 
 `@unclutter -idle 0.1`
 
