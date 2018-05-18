@@ -44,7 +44,7 @@ In order to disable screen blanking, the **/etc/lightdm/lightdm.conf** should be
 
 Use the `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart` command and add the following line to the file:
 
-`@chromium-browser --kiosk --incognito --disable-infobars http://www.example.com`
+`@chromium-browser --kiosk --incognito --disable-infobars http://localhost:8080`
 
 * `--kiosk` - opens Chromium in kiosk mode, thereby hiding menu and address bars and displaying only the browser's page window.
 * `--incognito` - opens Chromium in incognito mode, which removes the 'restore previous pages' message when incorrectly shut down.
@@ -70,8 +70,14 @@ As such, there is no detail to document here.
 
 # Development and Deployment
 
-_TODO_
+See the project's master [Development and Deployment](Development-and-Deployment) page for further information.
+
+An additional stage is included for this project **reboot mirror** in order to reboot the mirror to ensure the browser window displays the latest interface.
 
 ### Parameters
 
-_TODO_
+The following parameters are required to build the service, and should be passed through from the Jenkins pipeline:
+
+* `deploymentServer` - String Parameter: Server to deploy the Docker container
+* `deploymentUsername` - String Parameter: Username for the server the Docker container will be deployed to (used for ssh/scp)
+* `fileConfig` - String Parameter: Location of config file on host device
