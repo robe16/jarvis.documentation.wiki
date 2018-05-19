@@ -17,7 +17,7 @@ List of services to be developed and brought into the Jarvis ecosystem:
 
 * `DONE` LG TV (Netcast)
 * `DONE` Virgin Media (TiVo)
-* Xbox ONE
+* `DONE` Xbox ONE
 * `DONE` Nest
 * iCloud
 * `DONE` TV Listings
@@ -28,4 +28,4 @@ List of clients to be developed and brought into the Jarvis ecosystem:
 
 * `DONE` Web Server _(updates as new services added)_
 * Alexa proxy
-* `IN PROGRESS` Magic Mirror
+* `DONE` Mirror UI  _(updates as new services added)_
