@@ -13,6 +13,7 @@
 * [[Virgin Media (TiVo)|Virgin-Media-(TiVo)]]
 * [[Xbox One|Xbox-One]]
 * [[Nest|Nest]]
+* [[iCloud|iCloud]]
 * [[News|News]]
 * [[Weather|Weather]]
 * [[TV Listings|TV-Listings]]
