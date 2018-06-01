@@ -79,7 +79,7 @@ Sample response as follows:
             "daily": {...}
         },
         "days": {
-            "0": {
+            "2018-05-12": {
                 "date": "2018-05-12",
                 "nighttime": {...},
                 "daytime": {...},
