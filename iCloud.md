@@ -38,6 +38,13 @@ The configuration file should be structured as follows:
             "2fa_default": {
                 "deviceType": "SMS",
                 "phoneNumber": "********01"
+            },
+            "calendars": {
+                "id1": {
+                    "name": "Personal",
+                    "colour": "yellow"
+                },
+                "...": {...}
             }
         },
         "port": {
