@@ -118,9 +118,13 @@ Sample response as follows:
 ### Get calendar events
 
 GET `/icloud/events/all`
+
 GET `/icloud/events/today`
+
 GET `/icloud/events/tomorrow`
+
 GET `/icloud/events/date/<dateSpecific>`
+
 GET `/icloud/events/daterange/datefrom/<dateFrom>/dateto/<dateTo>`
 
 Returns calendar events. `dateSpecific`, `dateFrom` and `dateTo` to be in format `YYYY-MM-DD`
@@ -144,9 +148,13 @@ Sample response as follows:
 ### Get birthdays
 
 GET `/icloud/birthdays/all`
+
 GET `/icloud/birthdays/today`
+
 GET `/icloud/birthdays/tomorrow`
+
 GET `/icloud/birthdays/date/<dateSpecific>`
+
 GET `/icloud/birthdays/daterange/datefrom/<dateFrom>/dateto/<dateTo>`
 
 Returns birthdays from contacts. `dateSpecific`, `dateFrom` and `dateTo` to be in format `YYYY-MM-DD`
