@@ -139,11 +139,25 @@ Sample response as follows:
                 "start": "2018-06-05 12-00",
                 "end": "2018-06-05 12-30",
                 "duration": 30,
-                "allDay": false
+                "allDay": false,
+                "calendar": {
+                    "name": "Work",
+                    "colour": "green"
+                }
             },
             {...}
         ]
     }
+
+Values for `colour` include:
+* red
+* orange
+* yellow
+* green
+* blue
+* purple
+* pink
+* brown
 
 ### Get birthdays
 
