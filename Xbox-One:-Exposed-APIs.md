@@ -1,3 +1,5 @@
+### Get configuration
+
 GET `/config`
 
 Returns configuration information of the service.
