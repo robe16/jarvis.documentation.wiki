@@ -1,6 +1,6 @@
 ## [[Overview|Home]]
 
-* [[Continuous Integration and Continuous Deployment (CICD)|Continuous-Integration-and-Continuous-Deployment-(CICD)]]
+* [[Development and Deployment|Development-and-Deployment]]
 * [[Deployment Approach|Deployment-Approach]]
 * [[Code Structure|Code Structure]]
 * [[Taxonomy|Taxonomy]]
