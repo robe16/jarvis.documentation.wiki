@@ -14,6 +14,8 @@
 * [[Xbox One|Xbox-One]]
 * [[Nest|Nest]]
 * [[iCloud|iCloud]]
+  * [[Configuration|Cloud:-Configuration]]
+  * 2FA
 * [[News|News]]
 * [[Weather|Weather]]
 * [[TV Listings|TV-Listings]]
