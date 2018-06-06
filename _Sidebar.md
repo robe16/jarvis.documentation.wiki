@@ -38,8 +38,20 @@
   * [[Consumed APIs|Cloud:-Consumed-APIs]]
   * [[Development and Deployment|iCloud:-Development-and-Deployment]]
 * [[News|News]]
+  * [[Configuration|News:-Configuration]]
+  * [[Exposed APIs|News:-Exposed-APIs]]
+  * [[Consumed APIs|News:-Consumed-APIs]]
+  * [[Development and Deployment|News:-Development-and-Deployment]]
 * [[Weather|Weather]]
+  * [[Configuration|Weather:-Configuration]]
+  * [[Exposed APIs|Weather:-Exposed-APIs]]
+  * [[Consumed APIs|Weather:-Consumed-APIs]]
+  * [[Development and Deployment|Weather:-Development-and-Deployment]]
 * [[TV Listings|TV-Listings]]
+  * [[Configuration|TV-Listings:-Configuration]]
+  * [[Exposed APIs|TV-Listings:-Exposed-APIs]]
+  * [[Consumed APIs|TV-Listings:-Consumed-APIs]]
+  * [[Development and Deployment|TV-Listings:-Development-and-Deployment]]
 
 ## Interfaces
 
