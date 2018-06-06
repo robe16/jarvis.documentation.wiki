@@ -1,1 +1,5 @@
-All APIs consumed are exposed as exposed by the metoffice and sunrise-sunset.org client services. Details of these APIs can be found at https://www.metoffice.gov.uk/datapoint/support/api-reference and https://sunrise-sunset.org/api.
+All APIs consumed are exposed as exposed by the metoffice and sunrise-sunset.org client services.
+
+Developer documentation for metoffice.gov.uk: https://www.metoffice.gov.uk/datapoint/support/api-reference
+
+### Developer documentation for sunrise-sunset.org: https://sunrise-sunset.org/api
