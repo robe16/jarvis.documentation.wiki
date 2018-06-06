@@ -56,4 +56,8 @@
 ## Interfaces
 
 * [[Web Server|Web-Server]]
+  * [[Configuration|Web-Server:-Configuration]]
+  * [[Exposed APIs|Web-Server:-Exposed-APIs]]
+  * [[Consumed APIs|Web-Server:-Consumed-APIs]]
+  * [[Development and Deployment|Web-Server:-Development-and-Deployment]]
 * [[Mirror UI|Mirror-UI]]
