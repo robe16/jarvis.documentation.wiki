@@ -64,5 +64,6 @@
   * [[Hardware|Mirror-UI:-Hardware]]
   * [[Setup|Mirror-UI:-Setup]]
   * [[Configuration|Mirror-UI:-Configuration]]
+  * [[Exposed APIs|Mirror-UI:-Exposed-APIs]]
   * [[Consumed APIs|Mirror-UI:-Consumed-APIs]]
   * [[Development and Deployment|Mirror-UI:-Development-and-Deployment]]
