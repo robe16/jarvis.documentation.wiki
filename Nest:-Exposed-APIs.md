@@ -1,3 +1,13 @@
+* [Get configuration]()
+* [Get data](#get-data)
+  * [All](#all)
+  * [All devices](#all-devices)
+  * [Device type](#device-type)
+  * [Specific device](#specific-device)
+  * [All structures](#all-structures)
+  * [Specific structure](#specific-structure)
+* [Send device update](#send-device-update)
+
 For the fields `structures`, `thermostats`, `smoke_co_alarms` and `cameras`, the child fields will match those as per the Nest APIs (see section 'Consumed APIs'). Some data stripping is undertaken to the data prior to sending to the client - see `data_stripping.py`for further details.
 
 ### Get configuration
@@ -26,7 +36,9 @@ Sample response as follows:
         ]
     }
 
-### Get data - ALL
+### Get data
+
+#### All
 
 GET `/all`
 
@@ -41,7 +53,7 @@ Sample response as follows:
         "cameras": {...}
     }
 
-### Get data - DEVICES
+#### All devices
 
 GET `/devices`
 
@@ -55,7 +67,7 @@ Sample response as follows:
         "cameras": {...}
     }
 
-### Get data - THERMOSTATS/PROTECTS/CAMS
+#### Device type
 
 GET `/devices/<device_type>`
 
@@ -75,7 +87,7 @@ Sample response as follows:
         }
     }
 
-### Get data - SPECIFIC DEVICE
+#### Specific device
 
 GET `/devices/<device_type>/<device_id>`
 
