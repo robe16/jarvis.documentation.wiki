@@ -14,9 +14,6 @@
 * [[Xbox One|Xbox-One]]
 * [[Nest|Nest]]
 * [[iCloud|iCloud]]
-
-⋅⋅⋅* Test
-
 * [[News|News]]
 * [[Weather|Weather]]
 * [[TV Listings|TV-Listings]]
