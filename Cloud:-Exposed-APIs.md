@@ -1,7 +1,7 @@
 * [Get configuration](#get-configuration)
 * [Get devices](#get-devices)
 * [Get device location](#get-device-location)
-* [Get device status](#get device-status)
+* [Get device status](#get-device-status)
 * [Request device to play sound](#request-device-to-play-sound)
 * [Request device to enter lost mode](#request-device-to-enter-lost-mode)
 * [Get calendar events](#get-calendar-events)
