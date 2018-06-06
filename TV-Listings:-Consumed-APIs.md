@@ -1,0 +1,1 @@
+All APIs consumed are exposed as exposed by thebleborg client services. Details of these APIs can be found at http://bleb.org/tv/.
