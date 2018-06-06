@@ -18,6 +18,7 @@
   * [[Authentication|Cloud:-Authentication]]
   * [[Calendar Details Configuration|Cloud:-Calendar-Details-Configuration]]
   * [[Exposed APIs|Cloud:-Exposed-APIs]]
+  * [[Consumed APIs|Cloud:-Consumed-APIs]]
   * [[Jenkins Parameters|iCloud:-Jenkins-Parameters]]
 * [[News|News]]
 * [[Weather|Weather]]
