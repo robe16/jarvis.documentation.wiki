@@ -1,3 +1,12 @@
+* [Get Configuration](#get-configuration)
+* [Get commands](#get-commands)
+* [Send command](#send-command)
+* [Get channels](#get-channels)
+* [Send channel](#send-channel)
+* [Get current channel](#get-current-channel)
+* [Get recordings](#get-recordings)
+* [Enter pin](#enter-pin)
+
 ### Get configuration
 
 GET `/config`
