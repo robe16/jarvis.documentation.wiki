@@ -1,8 +1,16 @@
-* []()
-* [Service status]()
-* []()
-* []()
-* []()
+* [Home](#home)
+* [Service status](#service-status)
+* [Remove service](#remove-service)
+* [Service page](#service-page)
+* [Group page](#group-page)
+* [Send service command](#send-service-command)
+  * [tv_lg_netcast](#tv_lg_netcast)
+  * [virginmedia_tivo](#virginmedia_tivo)
+  * [nest](#nest)
+* [Get service image](#get-service-image)
+* [Get favicon](#get-favicon)
+* [Get image](#get-image)
+* [Get resource](#get-resource)
 
 ### Home
 
@@ -18,33 +26,33 @@ GET `/services/status`
 <kbd>![Service Status](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.servicestatus_browser.png)</kbd>
 **Figure: Service Status page (Browser)**
 
-### Remove Service
+### Remove service
 
 DELETE `/services/remove/<service_id>`
 
 Removes the service from the _webserver_ service's cache of available services. The service will only be made available once it is re-discovered from the service broadcast functionality.
 
-### Group Page
-
-GET `/group/page/<group_id>`
-
-<kbd>![Group Page](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.group_browser.png)</kbd>
-**Figure: Group page (Browser)**
-
-### Service Page
+### Service page
 
 GET `/service/page/<service_id>`
 
 <kbd>![Group Page](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.service_browser.png)</kbd>
 **Figure: Service page (Browser)**
 
-### Send Service Command
+### Group page
+
+GET `/group/page/<group_id>`
+
+<kbd>![Group Page](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.group_browser.png)</kbd>
+**Figure: Group page (Browser)**
+
+### Send service command
 
 POST `/service/command/<service_id>`
 
 Relays the command to the relevant service. Different services require different payload structures, examples as follows:
 
-**tv_lg_netcast**
+#### tv_lg_netcast
 
     {
         "type": "object",
@@ -63,7 +71,7 @@ Relays the command to the relevant service. Different services require different
 * Click on-screen cursor: `command` has value "touchClick"
 * Scroll page: `command` has value "touchWheel" and `touchWheelDirection` has value "up" or "down".
 
-**virginmedia_tivo**
+#### virginmedia_tivo
 
     {
         "type": "object",
@@ -77,7 +85,7 @@ Relays the command to the relevant service. Different services require different
 * Sending of channel name for service to instruct device to change channel: `command` has value "channel" and `channel` has value for the required _channel_name_.
 * Instruct service to send required numbers to enter pin number into device: `command` has value "enterpin".
 
-**nest**
+#### nest
 
     {
         "type": "object",
@@ -101,7 +109,7 @@ Relays the command to the relevant service. Different services require different
 
 Note: not all values are required - mandatory fields are `device_type` and `device_id`.
 
-### Get Service Image
+### Get service image
 
 GET `/service/image/<service_id>/<filename>`
 
@@ -109,7 +117,7 @@ Relay request to return image from service.
 
 HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the _parameters.py_ variable _bottle_resource_cache_life_.
 
-### Get Favicon
+### Get favicon
 
 GET `/favicon.ico`
 
@@ -117,7 +125,7 @@ Return favicon image held within the _webserver_ service.
 
 HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the _parameters.py_ variable _bottle_resource_cache_life_.
 
-### Get Image
+### Get image
 
 GET `/image/<category>/<filename>`
 
@@ -125,7 +133,7 @@ Return images held within the _webserver_ service.
 
 HTTP header `Cache-Control` is set to `public, max-age={age}`, where _age_ is set within the _parameters.py_ variable _bottle_resource_cache_life_.
 
-### Get Resource
+### Get resource
 
 GET `/resource/<type>/<filename>`
 
