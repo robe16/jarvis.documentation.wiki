@@ -1,3 +1,5 @@
+See the project's master [Development and Deployment](Development-and-Deployment) page for further information.
+
 The following parameters are required to build the service, and should be passed through from the Jenkins pipeline:
 
 * `serviceID` - String Parameter: serviceID that will be used for individual container image
