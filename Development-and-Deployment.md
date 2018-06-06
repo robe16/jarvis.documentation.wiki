@@ -6,7 +6,7 @@ The following demonstrations the high level process that has been implemented:
 
 SSH passwordless login has been setup between the CICD server and the server(s) that the Docker images will be deployed on as per the instructions detailed [here](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/). It is to be noted that the [private key must be placed in the `/var/lib/jenkins/.ssh` directory](https://stackoverflow.com/a/38546769) with the [relevant permissions set](https://stackoverflow.com/a/40258272) in order for passwordless access to be granted.
 
-**It should be noted that to date no tests have been written for any of the HomeControl applications**
+**It should be noted that to date no tests have been written for any of the Jarvis applications**
 
 ## Jenkins
 Each repository will contain a Jenkinsfile that is broken down into the following stages:
