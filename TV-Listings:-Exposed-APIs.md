@@ -2,7 +2,6 @@
 * [Get TV Listings](#get-tv-listings)
   * [All channels](#all-channels)
   * [Specified channel](#specified-channel)
-* []()
 
 All child fields within the `articles` field will be as per bleb.org API schema.
 
