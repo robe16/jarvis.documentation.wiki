@@ -1,3 +1,19 @@
+GET `/config`
+
+Returns configuration information of the service.
+
+Sample response as follows:
+
+    {
+        "service_id": "lounge_xboxone,
+        "name_long": "Lounge Xbox One",
+        "name_short": "Xbox One",
+        "groups": ["Lounge"],
+        "subservices": []
+    }
+
+### Get power status
+
 GET `/powerstatus`
 
 Returns a current power status of the device.
