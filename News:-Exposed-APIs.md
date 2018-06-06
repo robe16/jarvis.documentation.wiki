@@ -1,3 +1,7 @@
+* [Get configuration](#get-configuration)
+* [Get headlines](#get-headlines)
+* [Get news articles based on configured sources](#get-news-articles-based-on-configured-sources)
+
 All child fields within the `articles` field will be as per newspi.org API schema.
 
 ### Get configuration
@@ -16,7 +20,7 @@ Sample response as follows:
         "subservices": []
     }
 
-### Get Headlines
+### Get headlines
 
 GET `/news/headlines/<option>`
 
@@ -33,7 +37,7 @@ Sample response as follows:
         "sources": {...}
     }
 
-### Get News articles based on configured Sources
+### Get News articles based on configured sources
 
 GET `/news/sources/<option>`
 
