@@ -1,8 +1,8 @@
 * [Get configuration](#get-configuration)
 * [Get all details](#get-all-details)
-* [Get Location](#get-location)
-* [Get Forecast](#get-forecast)
-* [Get Sunrise & Sunset](#get-sunrise--sunset)
+* [Get location](#get-location)
+* [Get forecast](#get-forecast)
+* [Get sunrise & sunset](#get-sunrise--sunset)
 
 ### Get configuration
 
@@ -44,7 +44,7 @@ Sample response as follows:
         "location": {...}
     }
 
-### Get Location
+### Get location
 
 GET `/weather/location`
 
@@ -59,7 +59,7 @@ Sample response as follows:
         "elevation": "54.0"
     }
 
-### Get Forecast
+### Get forecast
 
 GET `/weather/forecast/<option>`
 
@@ -72,7 +72,7 @@ Sample response as follows:
 
     TODO
 
-### Get Sunrise & Sunset
+### Get sunrise & sunset
 
 GET `/weather/sunrise-sunset/<date>`
 
