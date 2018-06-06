@@ -1,3 +1,9 @@
+* [Get configuration](#get-configuration)
+* [Get all details](#get-all-details)
+* [Get Location](#get-location)
+* [Get Forecast](#get-forecast)
+* [Get Sunrise & Sunset](#get-sunrise--sunset)
+
 ### Get configuration
 
 GET `/config`
@@ -14,7 +20,7 @@ Sample response as follows:
         "subservices": []
     }
 
-### Get All details
+### Get all details
 
 GET `/weather/all`
 
