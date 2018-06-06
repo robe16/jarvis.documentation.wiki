@@ -61,3 +61,8 @@
   * [[Consumed APIs|Web-Server:-Consumed-APIs]]
   * [[Development and Deployment|Web-Server:-Development-and-Deployment]]
 * [[Mirror UI|Mirror-UI]]
+  * [[Hardware|Mirror-UI:-Hardware]]
+  * [[Setup|Mirror-UI:-Setup]]
+  * [[Configuration|Mirror-UI:-Configuration]]
+  * [[Consumed APIs|Mirror-UI:-Consumed-APIs]]
+  * [[Development and Deployment|Mirror-UI:-Development-and-Deployment]]
