@@ -1,3 +1,9 @@
+* [Get configuration](#get-configuration)
+* [Get TV Listings](#get-tv-listings)
+  * [All channels](#all-channels)
+  * [Specified channel](#specified-channel)
+* []()
+
 All child fields within the `articles` field will be as per bleb.org API schema.
 
 ### Get configuration
@@ -16,7 +22,9 @@ Sample response as follows:
         "subservices": []
     }
 
-### Get TV Listings - all channels
+### Get TV Listings
+
+#### All channels
 
 GET `/tvlistings/all`
 
@@ -24,7 +32,7 @@ Sample response as follows:
 
     TODO
 
-### Get TV Listings - specified channel
+#### Specified channel
 
 GET `/weather/channel/<channame>`
 
