@@ -1,3 +1,7 @@
+* [Get configuration](#get-configuration)
+* [Get power status](#get-power-status)
+* [Send command](#send-command)
+
 ### Get configuration
 
 GET `/config`
