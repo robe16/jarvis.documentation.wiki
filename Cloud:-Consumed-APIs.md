@@ -1,0 +1,1 @@
+All APIs consumed are exposed by the iCloud client service. All interactions are handled by the [PyiCloud](https://github.com/picklepete/pyicloud) library.
