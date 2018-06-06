@@ -1,3 +1,19 @@
+* [Get Configuration](#get-configuration)
+* [Get commands](#get-commands)
+* [Send command](#send-command)
+  * [Key input](#key-input)
+  * [Execute app](#execute-app)
+  * [Touch move](#touch-move)
+  * [Touch click](#touch-click)
+  * [Touch wheel](#touch-wheel)
+* [Get apps details](#get-apps-details)
+  * [All](#all)
+  * [Single](#single)
+* [Get 'AppIcon' image](#get-appicon-image)
+* [Get volume](#get-volume)
+* [Get 3D status](#get-3d-status)
+* [Get screenshot](#get-screenshot)
+
 ### Get configuration
 
 GET `/config`
