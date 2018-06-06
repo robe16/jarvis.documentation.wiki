@@ -1,3 +1,9 @@
+* []()
+* [Service status]()
+* []()
+* []()
+* []()
+
 ### Home
 
 GET `/`
@@ -5,7 +11,7 @@ GET `/`
 <kbd>![Home](https://github.com/robe16/jarvis.documentation/blob/master/images/screenshots/jarvis.webserver.screenshot.home_browser.png)</kbd>
 **Figure: Home page (Browser)**
 
-### Service Status
+### Service status
 
 GET `/services/status`
 
