@@ -14,44 +14,9 @@ Link to repository: https://github.com/robe16/jarvis.icloud
 
 ***
 
-### Developer documentation for Nest
+### Developer documentation for PyiCloud
 
 Online documentation: [https://github.com/picklepete/pyicloud](https://github.com/picklepete/pyicloud)
-
-# Configuration
-
-Service configuration should be located either directly in the `/config/config.json` directory, or Docker volume mapping should be used to ensure it is accessible via the Python script.
-
-The configuration file should be structured as follows:
-
-    {
-        "service_id": "icloud",
-        "name_long": "iCloud",
-        "name_short": "iCloud",
-        "groups": [
-            "Information"
-        ],
-        "subservices": [],
-        "details": {
-            "username": "name@email.co.uk",
-            "password": "P@$$w0rd",
-            "2fa_default": {
-                "deviceType": "SMS",
-                "phoneNumber": "********01"
-            },
-            "calendars": {
-                "id1": {
-                    "name": "Personal",
-                    "colour": "yellow"
-                },
-                "...": {...}
-            }
-        },
-        "port": {
-            "broadcast": 8080,
-            "listen": [8081, 8082, ...]
-        }
-    }
 
 # Exposed APIs
 
