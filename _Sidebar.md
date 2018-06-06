@@ -15,7 +15,10 @@
 * [[Nest|Nest]]
 * [[iCloud|iCloud]]
   * [[Configuration|Cloud:-Configuration]]
-  * 2FA
+  * [[Authentication|Cloud:-Authentication]]
+  * [[Calendar Details Configuration|Cloud:-Calendar-Details-Configuration]]
+  * [[Exposed APIs|Cloud:-Exposed-APIs]]
+  * [[Jenkins Parameters|Jenkins-Parameters]]
 * [[News|News]]
 * [[Weather|Weather]]
 * [[TV Listings|TV-Listings]]
