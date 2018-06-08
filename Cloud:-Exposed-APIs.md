@@ -99,10 +99,13 @@ Sample response as follows:
                 "end": "2018-06-05 12-30",
                 "duration": 30,
                 "allDay": false,
-                "calendar": {
-                    "name": "Work",
-                    "colour": "green"
-                }
+                "calendars": [
+                    "id1": {
+                        "name": "Work",
+                        "colour": "green"
+                    },
+                    ...
+                ]
             },
             {...}
         ]
