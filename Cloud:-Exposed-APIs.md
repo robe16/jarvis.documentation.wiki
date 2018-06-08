@@ -120,6 +120,9 @@ Values for `colour` include:
 * purple
 * pink
 * brown
+* teal
+* white
+* black
 
 ### Get birthdays
 
