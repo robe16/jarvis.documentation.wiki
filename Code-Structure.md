@@ -2,9 +2,13 @@ All services will use the following template for the file structures of the micr
 
     jarvis.<service_type>
     ├── src
+    │   ├── apis
+    │   │   ├── ...
     │   ├── common functions
     │   │   ├── query_to_string.py
     │   │   ├── redirect_url.py [*]
+    │   │   ├── request_enable_cors.py
+    │   │   ├── request_log_args.py
     │   │   ├── time_functions.py [*]
     │   │   ├── urlencode.py
     │   ├── config
@@ -18,21 +22,21 @@ All services will use the following template for the file structures of the micr
     │   │   │   ├── ...
     │   │   ├── log.py
     │   ├── resources
-    │   │   ├── 
-    │   ├── service
-    │   │   ├── <service_type>.py
-    │   │   ├── ...
-    │   ├── validation
     │   │   ├── global_resources
     │   │   │   ├── broadcast.py
-    │   │   │   ├── exposed_apis.py
     │   │   │   ├── log_vars.py
     │   │   │   ├── variables.py
-    │   │   │   ├── ... [*]
+    │   │   │   ├──...
     │   │   ├── lang
     │   │   │   ├── enGB
     │   │   │   │   ├── logs.py
     │   │   │   │   ├── ... [*]
+    │   │   │   ├──... [*]
+    │   ├── service
+    │   │   ├── <service_type>.py
+    │   │   ├── ...
+    │   ├── validation
+    │   │   ├── ...
     │   ├── parameters.py
     │   ├── portlistner.py
     │   ├── run.py
