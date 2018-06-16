@@ -29,12 +29,18 @@ GET `/`
 
 ### UI configuration
 
+GET `/config/config.js`
+
 _TODO_
 
 ### UI modules
 
+GET `/services/<service>/<filename>`
+
 _TODO_
 
 ### UI resources
+
+GET `/static/<type>/<filename>`
 
 Other web resources, such as .css and .js files are also requested by the web browser. The URI will be identical to the folder structure that the files are saved in along side the index.html file.
