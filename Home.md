@@ -19,7 +19,8 @@ List of services to be developed and brought into the Jarvis ecosystem:
 * `DONE` Virgin Media (TiVo)
 * `DONE` Xbox ONE
 * `DONE` Nest
-* iCloud
+* Ring
+* `IN DEVELOPMENT` iCloud
 * `DONE` TV Listings
 * `DONE` News
 * `DONE` Weather
