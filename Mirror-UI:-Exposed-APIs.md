@@ -2,6 +2,7 @@
 * [UI home page](#ui-home-page)
 * [UI configuration](#ui-home-page)
 * [UI modules](#ui-modules)
+* [UI images](#ui-images)
 * [UI resource](#ui-resource)
 
 ### Get configuration
@@ -39,6 +40,12 @@ _TODO_
 GET `/services/<service>/<filename>`
 
 _TODO_
+
+### UI images
+
+GET `/images/<type>/<filename>`
+
+Returns an image as per type (folder within webfiles/images directory) and filename.
 
 ### UI resources
 
