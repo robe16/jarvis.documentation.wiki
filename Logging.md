@@ -1,3 +1,7 @@
+**Note: This solution is being reviewed to use ElasticSearch Stack and will be updated in due course.**
+
+***
+
 A common logging approach is taken across all services to allow for consistent readability and ease of log correlation in future.
 
 All log entries are key value pairs in a CSV (Comma Separated Value) format.
