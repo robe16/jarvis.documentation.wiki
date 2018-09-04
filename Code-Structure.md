@@ -37,6 +37,7 @@ All services will use the following template for the file structures of the micr
     │   │   ├── ...
     │   ├── validation
     │   │   ├── ...
+    │   ├── cache.py
     │   ├── parameters.py
     │   ├── portlistner.py
     │   ├── run.py
