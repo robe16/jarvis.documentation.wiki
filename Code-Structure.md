@@ -33,14 +33,13 @@ All services will use the following template for the file structures of the micr
     │   │   │   │   ├── ... [*]
     │   │   │   ├──... [*]
     │   ├── service
-    │   │   ├── <service_type>.py
+    │   │   ├── start_service.py
     │   │   ├── ...
     │   ├── validation
     │   │   ├── ...
     │   ├── cache.py
-    │   ├── parameters.py
-    │   ├── portlistner.py
     │   ├── run.py
+    │   ├── server.py
 
 Note:
 * Items marked [*] are optional as required by each service
