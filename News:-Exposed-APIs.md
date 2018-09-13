@@ -81,3 +81,12 @@ Schema for the payload to be posted to the service as follows:
         "country": {"type" : "string", "enum": ["ae", "ar", "at", "au", ...]},
         "required": ["sources", "categories", "language", "country"]
     }
+
+Example request as follows:
+
+    {
+        "language": "en",
+        "sources": ["associated-press", "bbc-news", "new-scientist", "the-verge"],
+        "country": "gb",
+        "categories": ["general", "technology"]
+    }
