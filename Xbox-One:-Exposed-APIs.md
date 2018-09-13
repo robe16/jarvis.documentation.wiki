@@ -44,7 +44,7 @@ Schema for the payload to be posted to the service as follows:
         "required": ["command"]
     }
 
-#### Get configuration update web UI
+### Get configuration update web UI
 
 GET `/news/config.html`
 GET `/news/config.js`
