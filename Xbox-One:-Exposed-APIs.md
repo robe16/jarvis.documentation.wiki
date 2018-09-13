@@ -43,3 +43,25 @@ Schema for the payload to be posted to the service as follows:
         "command": {"type" : "string", "enum": ["power"]},
         "required": ["command"]
     }
+
+#### Get configuration update web UI
+
+GET `/news/config.html`
+GET `/news/config.js`
+
+Retrieves HTML and Javascript files for the web UI for the updating of configuration - categories, language, country and sources.
+
+### Send configuration update
+
+POST `/news/config/update`
+
+Sends configuration to be updated in _config.json_ file.
+
+    {
+        "type": "object",
+        "sources": {"type" : "array", "items": {"type": "string"}},
+        "categories": {"type": "array", "items": {"type": "string", "enum": ["business", "entertainment", "general", "health", "science", "sports", "technology"]}},
+        "language": {"type" : "string", "enum": ["ar", "de", "en", ...]},
+        "country": {"type" : "string", "enum": ["ae", "ar", "at", "au", ...]},
+        "required": ["sources", "categories", "language", "country"]
+    }
