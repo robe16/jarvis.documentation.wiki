@@ -60,6 +60,7 @@ Sample response as follows:
 ### Get configuration update web UI
 
 GET `/news/config.html`
+
 GET `/news/config.js`
 
 Retrieves HTML and Javascript files for the web UI for the updating of configuration - categories, language, country and sources.
