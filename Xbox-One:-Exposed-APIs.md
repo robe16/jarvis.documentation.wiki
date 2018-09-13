@@ -1,6 +1,8 @@
 * [Get configuration](#get-configuration)
 * [Get power status](#get-power-status)
 * [Send command](#send-command)
+* [Get configuration update web UI](#get-configuration-update-web-ui)
+* [Send configuration update](#send-configuration-update)
 
 ### Get configuration
 
