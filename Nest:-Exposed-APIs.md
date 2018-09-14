@@ -33,7 +33,8 @@ Sample response as follows:
                 ]
             },
             {...}
-        ]
+        ],
+        "ui_links": []
     }
 
 ### Get data
