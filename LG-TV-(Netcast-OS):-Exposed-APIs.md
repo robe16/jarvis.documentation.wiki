@@ -27,7 +27,8 @@ Sample response as follows:
         "name_long": "Lounge TV",
         "name_short": "TV",
         "groups": ["Lounge"],
-        "subservices": []
+        "subservices": [],
+        "ui_links": []
     }
 
 ### Get commands
