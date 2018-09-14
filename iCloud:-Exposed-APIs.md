@@ -20,8 +20,8 @@ Sample response as follows:
         "name_long": "iCloud",
         "name_short": "iCloud",
         "groups": ["Information"],
-        "subservices": []
-        ]
+        "subservices": [],
+        "ui_links": []
     }
 
 ### Get devices
