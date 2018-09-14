@@ -15,7 +15,8 @@ Sample response as follows:
         "name_long": "Lounge Xbox One",
         "name_short": "Xbox One",
         "groups": ["Lounge"],
-        "subservices": []
+        "subservices": [],
+        "ui_links": []
     }
 
 ### Get power status
