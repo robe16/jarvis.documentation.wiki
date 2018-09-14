@@ -18,7 +18,8 @@ Sample response as follows:
         "name_long": "TV Listings",
         "name_short": "TV Listings",
         "groups": ["Info", "Home Cinema"],
-        "subservices": []
+        "subservices": [],
+        "ui_links": []
     }
 
 ### Get TV Listings
