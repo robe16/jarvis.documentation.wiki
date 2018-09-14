@@ -20,7 +20,8 @@ Sample response as follows:
         "name_long": "Lounge Virgin Media",
         "name_short": "Virgin Media",
         "groups": ["Lounge"],
-        "subservices": []
+        "subservices": [],
+        "ui_links": []
     }
 
 ### Get commands
