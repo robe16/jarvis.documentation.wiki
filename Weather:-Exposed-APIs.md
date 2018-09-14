@@ -17,7 +17,8 @@ Sample response as follows:
         "name_long": "Weather",
         "name_short": "Weather",
         "groups": ["Info"],
-        "subservices": []
+        "subservices": [],
+        "ui_links": []
     }
 
 ### Get all details
