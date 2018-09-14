@@ -19,7 +19,12 @@ Sample response as follows:
         "name_long": "News",
         "name_short": "News",
         "groups": ["Info"],
-        "subservices": []
+        "subservices": [],
+        "ui_links": [
+            {"label": "Configuration",
+            "description": "Update configuration for countries",
+            "uri": "/news/config.html"}
+        ]
     }
 
 ### Get headlines
