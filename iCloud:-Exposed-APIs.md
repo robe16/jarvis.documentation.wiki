@@ -21,7 +21,11 @@ Sample response as follows:
         "name_short": "iCloud",
         "groups": ["Information"],
         "subservices": [],
-        "ui_links": []
+        "ui_links": [
+            {"label": "Authentication (2FA)",
+            "description": "Undertake two-factor authentication (2FA) to allow access to iCloud account.",
+            "uri": "/icloud/authentication/2fa/2fa.html"}
+        ]
     }
 
 ### Get devices
