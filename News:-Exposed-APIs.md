@@ -22,7 +22,7 @@ Sample response as follows:
         "subservices": [],
         "ui_links": [
             {"label": "Configuration",
-            "description": "Update configuration for countries",
+            "description": "Update configuration for categories, countries, language and sources.",
             "uri": "/news/config.html"}
         ]
     }
